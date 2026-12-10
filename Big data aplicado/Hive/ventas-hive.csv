@@ -1,0 +1,196 @@
+1,Laptop,Electronica,EU,2025,2,899.0
+2,Tablet,Electronica,EU,2025,1,399.0
+3,Camiseta,Textil,ASIA,2024,3,19.0
+4,Televisor,Electronica,US,2025,1,1099.0
+5,Portatil,Electronica,EU,2025,4,799.0
+6,Pantalon,Textil,US,2025,2,29.0
+7,Teclado,Electronica,EU,2025,5,49.0
+8,Zapatos,Textil,ASIA,2024,1,59.0
+9,Lavadora,Hogar,US,2025,1,499.0
+10,Frigorifico,Hogar,EU,2025,1,699.0
+
+
+ 🧩 Ejercicio: Ventas 2025 — Organización y optimización en Hive
+
+---
+
+# 🕹️ Objetivo
+
+Crear una base de datos de ventas, importar datos simulados y comprobar cómo influyen las distintas configuraciones de Hive:
+
+* tablas gestionadas y externas
+* particiones
+* buckets
+* ordenación
+* corrección del sesgo
+
+---
+
+# 📁 1. Crear base de datos
+
+-sql
+CREATE DATABASE IF NOT EXISTS ventasDB;
+USE ventasDB;
+-
+
+---
+
+# 📄 2. Crear una tabla gestionada simple
+
+-sql
+CREATE TABLE ventas_managed (
+  id INT,
+  producto STRING,
+  categoria STRING,
+  region STRING,
+  anio INT,
+  cantidad INT,
+  precio FLOAT
+)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+STORED AS TEXTFILE;
+-
+
+💬 Explicación en clase:
+
+> Esta es una tabla gestionada. Hive controlará su carpeta y los datos.
+> Si ejecutamos `DROP TABLE`, desaparecerá todo.
+
+---
+
+# 🌍 3. Cargar datos
+
+Puedes crear un pequeño CSV local (`ventas.csv`) con unas 10–15 líneas:
+
+-
+1,Laptop,Electronica,EU,2025,2,899.0
+2,Tablet,Electronica,EU,2025,1,399.0
+3,Camiseta,Textil,ASIA,2024,3,19.0
+4,Televisor,Electronica,US,2025,1,1099.0
+5,Portatil,Electronica,EU,2025,4,799.0
+6,Pantalon,Textil,US,2025,2,29.0
+7,Teclado,Electronica,EU,2025,5,49.0
+8,Zapatos,Textil,ASIA,2024,1,59.0
+9,Lavadora,Hogar,US,2025,1,499.0
+10,Frigorifico,Hogar,EU,2025,1,699.0
+-
+
+Cargarlo:
+
+-sql
+LOAD DATA LOCAL INPATH '/tmp/ventas.csv'
+INTO TABLE ventas_managed;
+-
+
+---
+
+# 🧱 4. Crear una tabla externa particionada
+
+-sql
+CREATE EXTERNAL TABLE ventas_ext (
+  id INT,
+  producto STRING,
+  categoria STRING,
+  cantidad INT,
+  precio FLOAT
+)
+PARTITIONED BY (region STRING, anio INT)
+ROW FORMAT DELIMITED
+FIELDS TERMINATED BY ','
+LOCATION '/user/hive/external/ventas_ext/';
+-
+
+💬 Explicación:
+
+> Ahora Hive solo gestiona el esquema.
+> Si borramos la tabla, los archivos seguirán existiendo en `/user/hive/external/ventas_ext/`.
+
+Para probarla, podrías mover manualmente algunos archivos o usar `ALTER TABLE ADD PARTITION`.
+
+---
+
+# 🪣 5. Crear una tabla con buckets y ordenación
+
+-sql
+CREATE TABLE empleados_bucketed (
+  id INT,
+  nombre STRING,
+  depto STRING,
+  salario FLOAT
+)
+CLUSTERED BY (depto)
+SORTED BY (salario DESC)
+INTO 3 BUCKETS
+STORED AS TEXTFILE;
+-
+
+💬 Explicación:
+
+> Aquí Hive dividirá los datos por departamento, y dentro de cada bucket los ordenará por salario.
+> Esto se nota cuando usamos `EXPLAIN` en consultas que filtran o agrupan por `depto`.
+
+---
+
+# ⚖️ 6. Ejemplo de Data Skewing
+
+Creamos una tabla para simular datos desbalanceados:
+
+-sql
+CREATE TABLE ventas_skewed (
+  id INT,
+  region STRING,
+  total FLOAT
+)
+SKEWED BY (region)
+ON (('EU'), ('US'))
+STORED AS DIRECTORIES;
+-
+
+💬 Explicación:
+
+> Indicamos que “EU” y “US” aparecen muy a menudo, y Hive los separará para que no saturen un mismo *reducer*.
+
+---
+
+# 🔍 7. Consultas de prueba
+
+ 🔹 Filtrar y ver particiones
+
+-sql
+SELECT * FROM ventas_ext WHERE region='EU' AND anio=2025;
+-
+
+✅ Observa si Hive usa *partition pruning* (en `EXPLAIN` debería aparecer).
+
+ 🔹 Agrupar datos
+
+-sql
+SELECT region, SUM(precio*cantidad) AS total_ventas
+FROM ventas_managed
+GROUP BY region;
+-
+
+ 🔹 Insertar en tabla particionada
+
+-sql
+INSERT INTO TABLE ventas_ext
+PARTITION (region='EU', anio=2025)
+SELECT id, producto, categoria, cantidad, precio
+FROM ventas_managed
+WHERE region='EU' AND anio=2025;
+-
+
+ 🔹 Consultar tabla bucketed
+
+-sql
+SELECT depto, AVG(salario)
+FROM empleados_bucketed
+GROUP BY depto;
+-
+
+ 🔹 Ver plan de ejecución
+
+-sql
+EXPLAIN SELECT * FROM ventas_ext WHERE region='EU';
+-

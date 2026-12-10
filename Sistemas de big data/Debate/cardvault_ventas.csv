@@ -1,0 +1,801 @@
+﻿fecha,juego,producto,categoria,rareza,precio_unitario,unidades,coste_unitario,canal,ingresos,coste_total,beneficio_bruto
+2025-01-01,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,5.9,3,3.65,Tienda física,17.700000000000003,10.95,6.7500000000000036
+2025-01-01,Pokémon,Caja de entrenador élite,Caja,Rara,23.47,2,13.49,Online,46.94,26.98,19.959999999999997
+2025-01-01,Lorcana,Fundas Lorcana,Accesorio,Común,11.34,4,6.4,Online,45.36,25.6,19.759999999999998
+2025-01-01,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,58.88,2,31.01,Tienda física,117.76,62.02,55.74
+2025-01-02,Magic: The Gathering,Sobre de expansión,Sobre,Ultra rara,5.2,2,3.16,Tienda física,10.4,6.32,4.08
+2025-01-02,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,5.42,5,3.06,Tienda física,27.1,15.3,11.8
+2025-01-02,Magic: The Gathering,Bundle,Caja,Rara,35.62,3,21.34,Tienda física,106.85999999999999,64.02,42.83999999999999
+2025-01-04,Magic: The Gathering,Sobre de expansión,Sobre,Rara,8.15,4,4.2,Tienda física,32.6,16.8,15.8
+2025-01-04,Pokémon,Charizard individual,Carta individual,Ultra rara,24.51,3,13.47,Tienda física,73.53,40.410000000000004,33.12
+2025-01-05,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,7.57,2,5.44,Tienda física,15.14,10.88,4.26
+2025-01-05,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,10.57,2,6.39,Tienda física,21.14,12.78,8.360000000000001
+2025-01-05,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,5.78,4,4.14,Online,23.12,16.56,6.560000000000002
+2025-01-05,Lorcana,Elsa individual,Carta individual,Rara,15.21,3,9.05,Online,45.63,27.150000000000002,18.48
+2025-01-06,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.84,5,2.92,Online,29.2,14.6,14.6
+2025-01-06,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,11.18,2,6.11,Online,22.36,12.22,10.139999999999999
+2025-01-07,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,35.92,3,26.45,Tienda física,107.76,79.35,28.41000000000001
+2025-01-08,Pokémon,Caja de entrenador élite,Caja,Rara,36.46,2,20.09,Tienda física,72.92,40.18,32.74
+2025-01-09,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,6.01,4,4.0,Online,24.04,16.0,8.04
+2025-01-09,Magic: The Gathering,Fundas Magic,Accesorio,Común,9.69,4,5.64,Tienda física,38.76,22.56,16.2
+2025-01-09,Pokémon,Caja de entrenador élite,Caja,Común,36.95,2,26.13,Tienda física,73.9,52.26,21.640000000000008
+2025-01-10,Pokémon,Fundas Pokémon,Accesorio,Poco común,10.58,2,7.41,Tienda física,21.16,14.82,6.34
+2025-01-10,Pokémon,Fundas Pokémon,Accesorio,Ultra rara,9.25,2,4.68,Tienda física,18.5,9.36,9.14
+2025-01-12,Pokémon,Charizard individual,Carta individual,Rara,19.41,3,14.01,Tienda física,58.230000000000004,42.03,16.200000000000003
+2025-01-12,Pokémon,Charizard individual,Carta individual,Ultra rara,20.87,3,13.54,Online,62.61,40.62,21.990000000000002
+2025-01-13,Pokémon,Caja de entrenador élite,Caja,Común,32.56,1,17.32,Online,32.56,17.32,15.240000000000002
+2025-01-13,Lorcana,Fundas Lorcana,Accesorio,Poco común,9.94,1,6.78,Online,9.94,6.78,3.1599999999999993
+2025-01-13,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,12.84,2,8.48,Online,25.68,16.96,8.719999999999999
+2025-01-14,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,51.4,3,31.08,Tienda física,154.2,93.24,60.959999999999994
+2025-01-14,Lorcana,Sobre de Lorcana,Sobre,Común,5.27,5,2.71,Online,26.349999999999998,13.55,12.799999999999997
+2025-01-15,Lorcana,Sobre de Lorcana,Sobre,Común,4.32,1,3.18,Tienda física,4.32,3.18,1.1400000000000001
+2025-01-15,Magic: The Gathering,Bundle,Caja,Común,43.97,3,23.05,Tienda física,131.91,69.15,62.75999999999999
+2025-01-16,Magic: The Gathering,Bundle,Caja,Poco común,43.11,3,24.22,Tienda física,129.32999999999998,72.66,56.66999999999999
+2025-01-17,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,5.43,5,3.02,Tienda física,27.15,15.1,12.049999999999999
+2025-01-18,Magic: The Gathering,Bundle,Caja,Ultra rara,34.35,3,17.59,Tienda física,103.05000000000001,52.769999999999996,50.280000000000015
+2025-01-19,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,5.03,5,3.5,Online,25.150000000000002,17.5,7.650000000000002
+2025-01-19,Pokémon,Fundas Pokémon,Accesorio,Rara,8.63,2,6.21,Tienda física,17.26,12.42,4.840000000000002
+2025-01-20,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,6.1,8,3.56,Tienda física,48.8,28.48,20.319999999999997
+2025-01-20,Pokémon,Caja de entrenador élite,Caja,Común,34.41,3,23.96,Tienda física,103.22999999999999,71.88,31.349999999999994
+2025-01-21,Magic: The Gathering,Sobre de expansión,Sobre,Rara,6.32,8,3.62,Online,50.56,28.96,21.6
+2025-01-21,Pokémon,Fundas Pokémon,Accesorio,Poco común,10.66,3,5.93,Online,31.98,17.79,14.190000000000001
+2025-01-22,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,4.88,7,3.44,Tienda física,34.16,24.08,10.079999999999998
+2025-01-22,Magic: The Gathering,Bundle,Caja,Poco común,51.83,3,29.73,Tienda física,155.49,89.19,66.30000000000001
+2025-01-23,Magic: The Gathering,Bundle,Caja,Rara,30.68,1,19.6,Online,30.68,19.6,11.079999999999998
+2025-01-23,Lorcana,Elsa individual,Carta individual,Ultra rara,16.78,1,12.15,Online,16.78,12.15,4.630000000000001
+2025-01-25,Pokémon,Caja de entrenador élite,Caja,Común,48.0,2,27.8,Tienda física,96.0,55.6,40.4
+2025-01-26,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,3.51,5,1.82,Online,17.549999999999997,9.1,8.449999999999998
+2025-01-27,Magic: The Gathering,Fundas Magic,Accesorio,Común,9.58,2,6.22,Tienda física,19.16,12.44,6.720000000000001
+2025-01-28,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,10.56,3,5.46,Tienda física,31.68,16.38,15.3
+2025-01-28,Pokémon,Fundas Pokémon,Accesorio,Común,6.1,1,4.45,Online,6.1,4.45,1.6499999999999995
+2025-01-28,Pokémon,Charizard individual,Carta individual,Rara,19.27,2,12.61,Tienda física,38.54,25.22,13.32
+2025-01-29,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,12.46,1,6.76,Tienda física,12.46,6.76,5.700000000000001
+2025-01-29,Lorcana,Caja de inicio,Caja,Común,31.17,1,16.62,Tienda física,31.17,16.62,14.55
+2025-02-02,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,4.93,8,2.73,Tienda física,39.44,21.84,17.599999999999998
+2025-02-02,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,6.81,5,4.73,Online,34.05,23.650000000000002,10.399999999999995
+2025-02-02,Yu-Gi-Oh!,Caja de sobres,Caja,Común,46.77,2,28.56,Tienda física,93.54,57.12,36.42000000000001
+2025-02-03,Magic: The Gathering,Sobre de expansión,Sobre,Común,2.84,5,1.54,Tienda física,14.2,7.7,6.499999999999999
+2025-02-04,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.5,5,4.03,Tienda física,27.5,20.150000000000002,7.349999999999998
+2025-02-04,Pokémon,Fundas Pokémon,Accesorio,Poco común,6.7,4,4.91,Online,26.8,19.64,7.16
+2025-02-04,Magic: The Gathering,Bundle,Caja,Común,54.11,3,40.01,Tienda física,162.32999999999998,120.03,42.29999999999998
+2025-02-04,Pokémon,Fundas Pokémon,Accesorio,Común,12.41,1,9.29,Online,12.41,9.29,3.120000000000001
+2025-02-04,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,3.05,6,1.99,Tienda física,18.299999999999997,11.94,6.359999999999998
+2025-02-05,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,41.92,1,30.75,Tienda física,41.92,30.75,11.170000000000002
+2025-02-05,Pokémon,Charizard individual,Carta individual,Poco común,23.59,3,15.52,Tienda física,70.77,46.56,24.209999999999994
+2025-02-05,Magic: The Gathering,Bundle,Caja,Común,64.16,1,38.74,Tienda física,64.16,38.74,25.419999999999995
+2025-02-06,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,5.5,4,2.82,Tienda física,22.0,11.28,10.72
+2025-02-06,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,12.01,4,8.27,Tienda física,48.04,33.08,14.96
+2025-02-06,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,7.02,2,4.2,Tienda física,14.04,8.4,5.639999999999999
+2025-02-07,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,2.91,4,1.71,Online,11.64,6.84,4.800000000000001
+2025-02-08,Magic: The Gathering,Fundas Magic,Accesorio,Común,8.53,2,5.27,Tienda física,17.06,10.54,6.52
+2025-02-08,Pokémon,Charizard individual,Carta individual,Ultra rara,19.6,3,14.0,Tienda física,58.800000000000004,42.0,16.800000000000004
+2025-02-08,Magic: The Gathering,Fundas Magic,Accesorio,Rara,9.77,1,5.23,Tienda física,9.77,5.23,4.539999999999999
+2025-02-08,Pokémon,Caja de entrenador élite,Caja,Poco común,30.64,1,20.88,Tienda física,30.64,20.88,9.760000000000002
+2025-02-08,Pokémon,Caja de entrenador élite,Caja,Poco común,36.96,2,23.58,Tienda física,73.92,47.16,26.760000000000005
+2025-02-08,Pokémon,Caja de entrenador élite,Caja,Poco común,48.89,1,25.96,Tienda física,48.89,25.96,22.93
+2025-02-10,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,15.29,3,9.29,Tienda física,45.87,27.869999999999997,18.0
+2025-02-10,Lorcana,Caja de inicio,Caja,Común,39.26,1,27.79,Tienda física,39.26,27.79,11.469999999999999
+2025-02-10,Magic: The Gathering,Bundle,Caja,Común,47.28,1,31.63,Tienda física,47.28,31.63,15.650000000000002
+2025-02-11,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,11.91,2,8.89,Online,23.82,17.78,6.039999999999999
+2025-02-11,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,8.85,4,5.95,Tienda física,35.4,23.8,11.599999999999998
+2025-02-12,Lorcana,Caja de inicio,Caja,Poco común,23.28,3,17.07,Online,69.84,51.21,18.630000000000003
+2025-02-13,Magic: The Gathering,Sobre de expansión,Sobre,Común,6.78,8,4.52,Tienda física,54.24,36.16,18.080000000000005
+2025-02-13,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,5.27,1,2.89,Tienda física,5.27,2.89,2.3799999999999994
+2025-02-13,Lorcana,Caja de inicio,Caja,Poco común,48.01,2,24.25,Online,96.02,48.5,47.519999999999996
+2025-02-13,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,4.94,5,2.91,Online,24.700000000000003,14.55,10.150000000000002
+2025-02-14,Pokémon,Caja de entrenador élite,Caja,Común,34.66,3,18.95,Online,103.97999999999999,56.849999999999994,47.129999999999995
+2025-02-15,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,5.85,3,2.98,Online,17.549999999999997,8.94,8.609999999999998
+2025-02-15,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,24.72,3,13.37,Tienda física,74.16,40.11,34.05
+2025-02-16,Lorcana,Caja de inicio,Caja,Rara,45.13,3,30.37,Tienda física,135.39000000000001,91.11,44.280000000000015
+2025-02-16,Magic: The Gathering,Fundas Magic,Accesorio,Común,10.66,2,6.09,Tienda física,21.32,12.18,9.14
+2025-02-16,Magic: The Gathering,Fundas Magic,Accesorio,Común,9.53,2,5.23,Tienda física,19.06,10.46,8.599999999999998
+2025-02-17,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.95,7,3.5,Tienda física,41.65,24.5,17.15
+2025-02-17,Magic: The Gathering,Bundle,Caja,Poco común,62.15,1,32.91,Tienda física,62.15,32.91,29.240000000000002
+2025-02-18,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Común,15.23,1,10.91,Tienda física,15.23,10.91,4.32
+2025-02-18,Magic: The Gathering,Bundle,Caja,Poco común,31.11,2,19.63,Tienda física,62.22,39.26,22.96
+2025-02-19,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,8.31,4,4.18,Tienda física,33.24,16.72,16.520000000000003
+2025-02-20,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,20.62,2,15.22,Tienda física,41.24,30.44,10.8
+2025-02-20,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,10.55,3,7.38,Tienda física,31.650000000000002,22.14,9.510000000000002
+2025-02-20,Pokémon,Charizard individual,Carta individual,Poco común,2.76,3,1.95,Tienda física,8.28,5.85,2.4299999999999997
+2025-02-20,Lorcana,Elsa individual,Carta individual,Ultra rara,18.83,1,12.6,Tienda física,18.83,12.6,6.229999999999999
+2025-02-21,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,8.55,4,5.0,Online,34.2,20.0,14.200000000000003
+2025-02-21,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,21.75,1,15.29,Tienda física,21.75,15.29,6.460000000000001
+2025-02-21,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Ultra rara,6.07,3,3.58,Tienda física,18.21,10.74,7.470000000000001
+2025-02-22,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,4.58,8,2.72,Tienda física,36.64,21.76,14.879999999999999
+2025-02-22,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,6.54,1,4.58,Online,6.54,4.58,1.96
+2025-02-22,Pokémon,Charizard individual,Carta individual,Poco común,14.63,3,10.27,Tienda física,43.89,30.81,13.080000000000002
+2025-02-22,Yu-Gi-Oh!,Caja de sobres,Caja,Común,42.44,2,24.31,Online,84.88,48.62,36.26
+2025-02-22,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Ultra rara,9.89,3,5.06,Online,29.67,15.18,14.490000000000002
+2025-02-22,Pokémon,Caja de entrenador élite,Caja,Poco común,57.54,1,32.99,Online,57.54,32.99,24.549999999999997
+2025-02-23,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,7.62,7,4.59,Online,53.34,32.129999999999995,21.210000000000008
+2025-02-23,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,7.62,4,4.16,Tienda física,30.48,16.64,13.84
+2025-02-23,Pokémon,Fundas Pokémon,Accesorio,Poco común,7.96,2,4.23,Tienda física,15.92,8.46,7.459999999999999
+2025-02-23,Magic: The Gathering,Bundle,Caja,Poco común,26.7,2,16.1,Tienda física,53.4,32.2,21.199999999999996
+2025-02-23,Magic: The Gathering,Fundas Magic,Accesorio,Común,3.29,3,1.85,Tienda física,9.870000000000001,5.550000000000001,4.32
+2025-02-23,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,23.72,2,12.03,Online,47.44,24.06,23.38
+2025-02-23,Lorcana,Elsa individual,Carta individual,Rara,17.94,2,12.34,Online,35.88,24.68,11.200000000000003
+2025-02-24,Pokémon,Charizard individual,Carta individual,Rara,18.93,2,12.32,Tienda física,37.86,24.64,13.219999999999999
+2025-02-26,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,41.62,2,29.74,Tienda física,83.24,59.48,23.759999999999998
+2025-02-27,Pokémon,Caja de entrenador élite,Caja,Poco común,33.46,1,22.01,Tienda física,33.46,22.01,11.45
+2025-02-27,Magic: The Gathering,Bundle,Caja,Poco común,52.26,1,33.65,Tienda física,52.26,33.65,18.61
+2025-02-27,Magic: The Gathering,Sobre de expansión,Sobre,Común,6.56,6,4.91,Tienda física,39.36,29.46,9.899999999999999
+2025-02-27,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,4.8,3,3.05,Online,14.399999999999999,9.149999999999999,5.25
+2025-02-27,Magic: The Gathering,Sobre de expansión,Sobre,Común,3.72,7,2.59,Online,26.040000000000003,18.13,7.910000000000004
+2025-02-27,Lorcana,Fundas Lorcana,Accesorio,Rara,10.84,2,6.42,Tienda física,21.68,12.84,8.84
+2025-02-28,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,6.45,8,3.39,Tienda física,51.6,27.12,24.48
+2025-03-01,Pokémon,Fundas Pokémon,Accesorio,Común,8.94,2,4.81,Tienda física,17.88,9.62,8.26
+2025-03-01,Pokémon,Charizard individual,Carta individual,Rara,24.57,1,14.34,Tienda física,24.57,14.34,10.23
+2025-03-03,Magic: The Gathering,Sobre de expansión,Sobre,Rara,8.09,8,4.05,Tienda física,64.72,32.4,32.32
+2025-03-03,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,7.22,5,3.66,Tienda física,36.1,18.3,17.8
+2025-03-03,Magic: The Gathering,Sobre de expansión,Sobre,Común,6.29,7,4.32,Tienda física,44.03,30.240000000000002,13.79
+2025-03-04,Magic: The Gathering,Bundle,Caja,Poco común,28.69,1,20.5,Online,28.69,20.5,8.190000000000001
+2025-03-04,Pokémon,Fundas Pokémon,Accesorio,Rara,12.31,3,7.79,Online,36.93,23.37,13.559999999999999
+2025-03-04,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,7.92,5,4.9,Online,39.6,24.5,15.100000000000001
+2025-03-04,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,7.65,4,5.22,Online,30.6,20.88,9.720000000000002
+2025-03-06,Pokémon,Charizard individual,Carta individual,Poco común,16.85,2,8.43,Online,33.7,16.86,16.840000000000003
+2025-03-06,Lorcana,Elsa individual,Carta individual,Rara,19.68,2,13.03,Tienda física,39.36,26.06,13.3
+2025-03-06,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,7.91,3,4.87,Tienda física,23.73,14.61,9.120000000000001
+2025-03-07,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,24.26,1,16.56,Tienda física,24.26,16.56,7.700000000000003
+2025-03-07,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.53,2,2.49,Tienda física,9.06,4.98,4.08
+2025-03-09,Pokémon,Charizard individual,Carta individual,Rara,16.4,3,10.84,Tienda física,49.199999999999996,32.519999999999996,16.68
+2025-03-10,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,4.26,1,2.66,Tienda física,4.26,2.66,1.5999999999999996
+2025-03-10,Magic: The Gathering,Fundas Magic,Accesorio,Común,8.11,3,5.67,Tienda física,24.33,17.009999999999998,7.32
+2025-03-10,Pokémon,Caja de entrenador élite,Caja,Poco común,41.72,1,22.0,Tienda física,41.72,22.0,19.72
+2025-03-11,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,4.6,6,2.83,Tienda física,27.599999999999998,16.98,10.619999999999997
+2025-03-13,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,57.55,1,37.09,Tienda física,57.55,37.09,20.459999999999994
+2025-03-13,Magic: The Gathering,Bundle,Caja,Común,38.59,2,25.42,Online,77.18,50.84,26.340000000000003
+2025-03-15,Pokémon,Caja de entrenador élite,Caja,Rara,57.19,3,38.06,Online,171.57,114.18,57.389999999999986
+2025-03-16,Magic: The Gathering,Bundle,Caja,Común,52.58,1,30.03,Tienda física,52.58,30.03,22.549999999999997
+2025-03-16,Magic: The Gathering,Bundle,Caja,Común,31.1,2,21.16,Tienda física,62.2,42.32,19.880000000000003
+2025-03-16,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,7.86,1,4.91,Tienda física,7.86,4.91,2.95
+2025-03-17,Magic: The Gathering,Sobre de expansión,Sobre,Rara,7.33,6,5.31,Online,43.980000000000004,31.86,12.120000000000005
+2025-03-17,Magic: The Gathering,Sobre de expansión,Sobre,Rara,3.72,4,1.98,Tienda física,14.88,7.92,6.960000000000001
+2025-03-17,Pokémon,Caja de entrenador élite,Caja,Común,45.32,2,33.45,Online,90.64,66.9,23.739999999999995
+2025-03-19,Magic: The Gathering,Sobre de expansión,Sobre,Común,6.69,5,3.9,Tienda física,33.45,19.5,13.950000000000003
+2025-03-21,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,7.03,2,3.76,Tienda física,14.06,7.52,6.540000000000001
+2025-03-22,Magic: The Gathering,Fundas Magic,Accesorio,Rara,9.52,1,6.43,Online,9.52,6.43,3.09
+2025-03-22,Yu-Gi-Oh!,Caja de sobres,Caja,Común,52.32,3,32.25,Tienda física,156.96,96.75,60.21000000000001
+2025-03-22,Pokémon,Caja de entrenador élite,Caja,Común,34.45,1,22.95,Online,34.45,22.95,11.500000000000004
+2025-03-23,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,2.04,8,1.05,Tienda física,16.32,8.4,7.92
+2025-03-24,Magic: The Gathering,Bundle,Caja,Poco común,36.71,2,26.39,Tienda física,73.42,52.78,20.64
+2025-03-25,Lorcana,Elsa individual,Carta individual,Ultra rara,22.73,1,12.68,Tienda física,22.73,12.68,10.05
+2025-03-26,Pokémon,Charizard individual,Carta individual,Ultra rara,15.14,2,9.44,Online,30.28,18.88,11.400000000000002
+2025-03-27,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,17.98,3,12.91,Tienda física,53.94,38.730000000000004,15.209999999999994
+2025-03-27,Magic: The Gathering,Sobre de expansión,Sobre,Común,7.74,6,5.03,Online,46.44,30.18,16.259999999999998
+2025-03-29,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,23.8,2,13.87,Online,47.6,27.74,19.860000000000003
+2025-03-30,Magic: The Gathering,Bundle,Caja,Común,51.39,2,35.72,Tienda física,102.78,71.44,31.340000000000003
+2025-03-30,Pokémon,Fundas Pokémon,Accesorio,Ultra rara,8.07,4,5.54,Tienda física,32.28,22.16,10.120000000000001
+2025-03-31,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.95,3,3.61,Tienda física,14.850000000000001,10.83,4.020000000000001
+2025-03-31,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,7.64,3,4.26,Tienda física,22.919999999999998,12.78,10.139999999999999
+2025-03-31,Pokémon,Charizard individual,Carta individual,Ultra rara,14.1,1,8.06,Tienda física,14.1,8.06,6.039999999999999
+2025-04-01,Pokémon,Caja de entrenador élite,Caja,Común,51.03,1,34.08,Online,51.03,34.08,16.950000000000003
+2025-04-02,Lorcana,Fundas Lorcana,Accesorio,Común,7.01,2,4.78,Tienda física,14.02,9.56,4.459999999999999
+2025-04-02,Yu-Gi-Oh!,Caja de sobres,Caja,Ultra rara,55.39,1,40.26,Tienda física,55.39,40.26,15.130000000000003
+2025-04-02,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,8.58,4,5.02,Tienda física,34.32,20.08,14.240000000000002
+2025-04-03,Yu-Gi-Oh!,Caja de sobres,Caja,Común,46.71,3,23.93,Online,140.13,71.78999999999999,68.34
+2025-04-04,Magic: The Gathering,Bundle,Caja,Común,40.33,2,27.57,Tienda física,80.66,55.14,25.519999999999996
+2025-04-05,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,7.02,4,4.31,Tienda física,28.08,17.24,10.84
+2025-04-05,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.12,6,2.19,Online,24.72,13.14,11.579999999999998
+2025-04-05,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,4.96,8,3.52,Tienda física,39.68,28.16,11.52
+2025-04-06,Pokémon,Caja de entrenador élite,Caja,Común,53.28,3,29.44,Tienda física,159.84,88.32000000000001,71.52
+2025-04-06,Pokémon,Caja de entrenador élite,Caja,Común,30.53,3,19.63,Tienda física,91.59,58.89,32.7
+2025-04-06,Magic: The Gathering,Bundle,Caja,Común,45.72,1,26.33,Tienda física,45.72,26.33,19.39
+2025-04-06,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,4.5,2,2.97,Tienda física,9.0,5.94,3.0599999999999996
+2025-04-06,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,9.57,4,5.57,Tienda física,38.28,22.28,16.0
+2025-04-07,Pokémon,Sobre Escarlata y Púrpura,Sobre,Ultra rara,4.76,3,3.35,Online,14.28,10.05,4.229999999999999
+2025-04-07,Magic: The Gathering,Bundle,Caja,Común,43.38,3,28.25,Tienda física,130.14000000000001,84.75,45.390000000000015
+2025-04-08,Magic: The Gathering,Bundle,Caja,Común,32.93,1,17.84,Tienda física,32.93,17.84,15.09
+2025-04-08,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,9.67,4,5.4,Online,38.68,21.6,17.08
+2025-04-08,Pokémon,Fundas Pokémon,Accesorio,Común,7.93,4,5.27,Online,31.72,21.08,10.64
+2025-04-09,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,20.14,2,12.49,Tienda física,40.28,24.98,15.3
+2025-04-09,Pokémon,Fundas Pokémon,Accesorio,Poco común,7.68,2,4.32,Tienda física,15.36,8.64,6.719999999999999
+2025-04-09,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,37.56,1,20.14,Tienda física,37.56,20.14,17.42
+2025-04-09,Magic: The Gathering,Bundle,Caja,Común,44.3,1,25.89,Tienda física,44.3,25.89,18.409999999999997
+2025-04-09,Lorcana,Caja de inicio,Caja,Poco común,36.11,2,19.88,Tienda física,72.22,39.76,32.46
+2025-04-09,Lorcana,Elsa individual,Carta individual,Poco común,18.59,3,10.48,Tienda física,55.769999999999996,31.44,24.329999999999995
+2025-04-09,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,4.61,4,2.4,Tienda física,18.44,9.6,8.840000000000002
+2025-04-09,Lorcana,Fundas Lorcana,Accesorio,Poco común,10.7,2,7.08,Tienda física,21.4,14.16,7.239999999999998
+2025-04-09,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,5.82,6,3.6,Tienda física,34.92,21.6,13.32
+2025-04-10,Pokémon,Charizard individual,Carta individual,Común,15.46,3,11.17,Tienda física,46.38,33.51,12.870000000000005
+2025-04-10,Magic: The Gathering,Sobre de expansión,Sobre,Común,7.24,3,3.79,Online,21.72,11.370000000000001,10.349999999999998
+2025-04-10,Magic: The Gathering,Bundle,Caja,Poco común,44.8,1,26.55,Tienda física,44.8,26.55,18.249999999999996
+2025-04-10,Pokémon,Caja de entrenador élite,Caja,Rara,46.47,1,29.79,Tienda física,46.47,29.79,16.68
+2025-04-11,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,7.5,3,4.71,Tienda física,22.5,14.129999999999999,8.370000000000001
+2025-04-11,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,19.85,1,11.91,Online,19.85,11.91,7.940000000000001
+2025-04-11,Magic: The Gathering,Bundle,Caja,Común,42.73,3,31.81,Tienda física,128.19,95.42999999999999,32.760000000000005
+2025-04-11,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,7.25,8,3.73,Tienda física,58.0,29.84,28.16
+2025-04-13,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,43.22,3,24.73,Online,129.66,74.19,55.47
+2025-04-13,Yu-Gi-Oh!,Caja de sobres,Caja,Común,33.08,1,20.41,Tienda física,33.08,20.41,12.669999999999998
+2025-04-13,Magic: The Gathering,Bundle,Caja,Común,54.08,3,40.4,Tienda física,162.24,121.19999999999999,41.04000000000002
+2025-04-13,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,17.89,1,11.53,Online,17.89,11.53,6.360000000000001
+2025-04-14,Yu-Gi-Oh!,Caja de sobres,Caja,Común,43.19,3,25.46,Online,129.57,76.38,53.19
+2025-04-14,Pokémon,Charizard individual,Carta individual,Ultra rara,15.73,2,9.46,Online,31.46,18.92,12.54
+2025-04-15,Pokémon,Fundas Pokémon,Accesorio,Común,9.5,4,5.36,Tienda física,38.0,21.44,16.56
+2025-04-15,Magic: The Gathering,Bundle,Caja,Común,35.2,3,24.81,Tienda física,105.60000000000001,74.42999999999999,31.170000000000016
+2025-04-16,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,6.37,2,4.19,Tienda física,12.74,8.38,4.359999999999999
+2025-04-16,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,10.32,2,5.51,Tienda física,20.64,11.02,9.620000000000001
+2025-04-17,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.85,7,3.89,Tienda física,40.949999999999996,27.23,13.719999999999995
+2025-04-18,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,12.53,1,8.93,Tienda física,12.53,8.93,3.5999999999999996
+2025-04-18,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,14.26,3,9.74,Tienda física,42.78,29.22,13.560000000000002
+2025-04-19,Lorcana,Elsa individual,Carta individual,Rara,19.32,3,13.35,Tienda física,57.96,40.05,17.910000000000004
+2025-04-22,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,28.35,1,18.94,Tienda física,28.35,18.94,9.41
+2025-04-22,Lorcana,Caja de inicio,Caja,Común,35.83,1,19.2,Online,35.83,19.2,16.63
+2025-04-22,Magic: The Gathering,Carta individual MTG,Carta individual,Común,11.63,3,7.3,Tienda física,34.89,21.9,12.990000000000002
+2025-04-23,Magic: The Gathering,Sobre de expansión,Sobre,Común,3.68,5,2.46,Online,18.400000000000002,12.3,6.100000000000001
+2025-04-23,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,5.52,3,3.73,Tienda física,16.56,11.19,5.369999999999999
+2025-04-23,Pokémon,Charizard individual,Carta individual,Rara,15.53,1,8.99,Tienda física,15.53,8.99,6.539999999999999
+2025-04-23,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,24.15,2,16.7,Online,48.3,33.4,14.899999999999999
+2025-04-23,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,12.37,3,6.31,Tienda física,37.11,18.93,18.18
+2025-04-24,Magic: The Gathering,Bundle,Caja,Común,33.11,3,23.67,Tienda física,99.33,71.01,28.319999999999993
+2025-04-24,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,19.53,2,11.21,Online,39.06,22.42,16.64
+2025-04-25,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,17.82,2,12.91,Online,35.64,25.82,9.82
+2025-04-26,Magic: The Gathering,Bundle,Caja,Rara,38.29,3,20.84,Tienda física,114.87,62.519999999999996,52.35000000000001
+2025-04-26,Yu-Gi-Oh!,Caja de sobres,Caja,Común,39.48,1,20.35,Tienda física,39.48,20.35,19.129999999999995
+2025-04-26,Pokémon,Fundas Pokémon,Accesorio,Común,6.53,4,4.15,Tienda física,26.12,16.6,9.52
+2025-04-27,Lorcana,Sobre de Lorcana,Sobre,Poco común,7.3,5,4.64,Tienda física,36.5,23.2,13.3
+2025-04-27,Magic: The Gathering,Sobre de expansión,Sobre,Rara,2.19,1,1.46,Tienda física,2.19,1.46,0.73
+2025-04-28,Pokémon,Charizard individual,Carta individual,Común,24.13,1,12.22,Online,24.13,12.22,11.909999999999998
+2025-04-28,Pokémon,Caja de entrenador élite,Caja,Rara,38.84,3,27.39,Tienda física,116.52000000000001,82.17,34.35000000000001
+2025-04-29,Lorcana,Fundas Lorcana,Accesorio,Poco común,10.47,1,5.26,Tienda física,10.47,5.26,5.210000000000001
+2025-04-30,Pokémon,Charizard individual,Carta individual,Rara,19.14,1,13.76,Online,19.14,13.76,5.380000000000001
+2025-04-30,Yu-Gi-Oh!,Caja de sobres,Caja,Común,46.83,2,25.27,Tienda física,93.66,50.54,43.12
+2025-05-01,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,25.27,1,16.33,Online,25.27,16.33,8.940000000000001
+2025-05-02,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,39.03,1,22.75,Online,39.03,22.75,16.28
+2025-05-02,Lorcana,Elsa individual,Carta individual,Rara,14.61,2,7.89,Online,29.22,15.78,13.44
+2025-05-02,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,6.56,6,4.39,Tienda física,39.36,26.339999999999996,13.020000000000003
+2025-05-02,Yu-Gi-Oh!,Caja de sobres,Caja,Común,40.56,2,26.56,Tienda física,81.12,53.12,28.000000000000007
+2025-05-02,Magic: The Gathering,Bundle,Caja,Común,44.52,2,26.92,Tienda física,89.04,53.84,35.2
+2025-05-03,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,25.58,3,15.35,Tienda física,76.74,46.05,30.689999999999998
+2025-05-04,Yu-Gi-Oh!,Caja de sobres,Caja,Común,52.88,1,39.61,Tienda física,52.88,39.61,13.270000000000003
+2025-05-04,Pokémon,Fundas Pokémon,Accesorio,Común,9.48,4,6.28,Tienda física,37.92,25.12,12.8
+2025-05-05,Magic: The Gathering,Bundle,Caja,Común,43.78,2,22.69,Tienda física,87.56,45.38,42.18
+2025-05-06,Magic: The Gathering,Bundle,Caja,Poco común,47.94,2,25.32,Online,95.88,50.64,45.239999999999995
+2025-05-06,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,38.77,3,25.05,Tienda física,116.31,75.15,41.16
+2025-05-06,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Ultra rara,6.23,1,4.17,Online,6.23,4.17,2.0600000000000005
+2025-05-06,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,8.05,4,5.52,Online,32.2,22.08,10.120000000000005
+2025-05-07,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,9.74,4,5.74,Tienda física,38.96,22.96,16.0
+2025-05-07,Yu-Gi-Oh!,Caja de sobres,Caja,Común,40.24,1,21.36,Tienda física,40.24,21.36,18.880000000000003
+2025-05-08,Lorcana,Elsa individual,Carta individual,Poco común,13.76,3,7.62,Online,41.28,22.86,18.42
+2025-05-08,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,11.38,4,5.86,Tienda física,45.52,23.44,22.080000000000002
+2025-05-08,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,6.81,7,4.22,Tienda física,47.669999999999995,29.54,18.129999999999995
+2025-05-08,Lorcana,Elsa individual,Carta individual,Rara,22.27,3,16.48,Online,66.81,49.44,17.370000000000005
+2025-05-09,Pokémon,Caja de entrenador élite,Caja,Común,40.24,3,25.92,Tienda física,120.72,77.76,42.959999999999994
+2025-05-09,Pokémon,Fundas Pokémon,Accesorio,Poco común,3.4,2,2.2,Online,6.8,4.4,2.3999999999999995
+2025-05-09,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,4.83,7,3.13,Tienda física,33.81,21.91,11.900000000000002
+2025-05-10,Lorcana,Sobre de Lorcana,Sobre,Poco común,5.38,6,3.99,Tienda física,32.28,23.94,8.34
+2025-05-10,Yu-Gi-Oh!,Caja de sobres,Caja,Común,49.99,2,34.45,Tienda física,99.98,68.9,31.08
+2025-05-11,Magic: The Gathering,Carta individual MTG,Carta individual,Común,12.65,1,7.68,Tienda física,12.65,7.68,4.970000000000001
+2025-05-11,Pokémon,Caja de entrenador élite,Caja,Poco común,45.28,3,23.6,Tienda física,135.84,70.80000000000001,65.03999999999999
+2025-05-11,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,5.2,7,3.81,Online,36.4,26.67,9.729999999999997
+2025-05-11,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,16.31,3,9.28,Online,48.92999999999999,27.839999999999996,21.089999999999996
+2025-05-12,Lorcana,Sobre de Lorcana,Sobre,Ultra rara,6.96,4,4.37,Online,27.84,17.48,10.36
+2025-05-13,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.78,3,3.23,Tienda física,17.34,9.69,7.65
+2025-05-13,Pokémon,Fundas Pokémon,Accesorio,Común,12.48,1,7.8,Tienda física,12.48,7.8,4.680000000000001
+2025-05-14,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Poco común,21.33,1,15.87,Online,21.33,15.87,5.459999999999999
+2025-05-14,Magic: The Gathering,Bundle,Caja,Común,48.87,3,27.91,Tienda física,146.60999999999999,83.73,62.87999999999998
+2025-05-15,Lorcana,Elsa individual,Carta individual,Común,12.57,2,8.33,Online,25.14,16.66,8.48
+2025-05-15,Magic: The Gathering,Bundle,Caja,Común,46.83,2,32.41,Tienda física,93.66,64.82,28.840000000000003
+2025-05-15,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.99,5,3.62,Tienda física,24.950000000000003,18.1,6.850000000000001
+2025-05-16,Lorcana,Elsa individual,Carta individual,Rara,17.08,3,12.14,Tienda física,51.239999999999995,36.42,14.819999999999993
+2025-05-16,Pokémon,Sobre Escarlata y Púrpura,Sobre,Ultra rara,5.13,6,2.59,Tienda física,30.78,15.54,15.240000000000002
+2025-05-16,Lorcana,Caja de inicio,Caja,Común,38.31,1,23.71,Tienda física,38.31,23.71,14.600000000000001
+2025-05-17,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,5.54,6,3.46,Tienda física,33.24,20.759999999999998,12.480000000000004
+2025-05-19,Pokémon,Charizard individual,Carta individual,Poco común,14.1,1,8.19,Tienda física,14.1,8.19,5.91
+2025-05-20,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,6.62,7,4.86,Tienda física,46.34,34.02,12.32
+2025-05-21,Pokémon,Fundas Pokémon,Accesorio,Común,12.49,2,9.01,Tienda física,24.98,18.02,6.960000000000001
+2025-05-21,Pokémon,Fundas Pokémon,Accesorio,Poco común,4.03,3,2.88,Tienda física,12.09,8.64,3.4499999999999993
+2025-05-22,Magic: The Gathering,Fundas Magic,Accesorio,Rara,12.97,4,9.59,Tienda física,51.88,38.36,13.520000000000003
+2025-05-23,Pokémon,Charizard individual,Carta individual,Ultra rara,15.17,3,9.86,Tienda física,45.51,29.58,15.93
+2025-05-23,Pokémon,Caja de entrenador élite,Caja,Poco común,48.33,2,29.7,Online,96.66,59.4,37.26
+2025-05-23,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.58,6,3.74,Online,33.480000000000004,22.44,11.040000000000003
+2025-05-24,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,10.09,3,5.85,Online,30.27,17.549999999999997,12.720000000000002
+2025-05-24,Pokémon,Charizard individual,Carta individual,Ultra rara,14.97,1,9.3,Online,14.97,9.3,5.67
+2025-05-24,Yu-Gi-Oh!,Caja de sobres,Caja,Común,25.99,1,15.61,Tienda física,25.99,15.61,10.379999999999999
+2025-05-24,Pokémon,Charizard individual,Carta individual,Ultra rara,24.39,2,12.57,Tienda física,48.78,25.14,23.64
+2025-05-24,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,7.1,4,4.25,Tienda física,28.4,17.0,11.399999999999999
+2025-05-24,Pokémon,Charizard individual,Carta individual,Poco común,23.31,3,13.42,Tienda física,69.92999999999999,40.26,29.669999999999995
+2025-05-24,Lorcana,Caja de inicio,Caja,Común,24.52,1,14.83,Tienda física,24.52,14.83,9.69
+2025-05-25,Magic: The Gathering,Fundas Magic,Accesorio,Común,8.19,1,5.81,Tienda física,8.19,5.81,2.38
+2025-05-25,Lorcana,Sobre de Lorcana,Sobre,Poco común,2.92,5,1.56,Tienda física,14.6,7.800000000000001,6.799999999999999
+2025-05-25,Lorcana,Fundas Lorcana,Accesorio,Poco común,9.53,4,5.6,Online,38.12,22.4,15.719999999999999
+2025-05-25,Magic: The Gathering,Bundle,Caja,Poco común,35.67,2,25.91,Tienda física,71.34,51.82,19.520000000000003
+2025-05-26,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,5.25,6,3.76,Tienda física,31.5,22.56,8.940000000000001
+2025-05-26,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,58.89,2,44.0,Tienda física,117.78,88.0,29.78
+2025-05-27,Pokémon,Charizard individual,Carta individual,Ultra rara,13.62,3,8.16,Tienda física,40.86,24.48,16.38
+2025-05-27,Pokémon,Caja de entrenador élite,Caja,Común,66.04,1,36.07,Tienda física,66.04,36.07,29.970000000000006
+2025-05-27,Lorcana,Elsa individual,Carta individual,Ultra rara,15.43,3,10.15,Tienda física,46.29,30.450000000000003,15.839999999999996
+2025-05-27,Pokémon,Fundas Pokémon,Accesorio,Común,7.34,3,5.35,Tienda física,22.02,16.049999999999997,5.970000000000002
+2025-05-27,Pokémon,Charizard individual,Carta individual,Rara,26.54,1,16.07,Tienda física,26.54,16.07,10.469999999999999
+2025-05-27,Pokémon,Fundas Pokémon,Accesorio,Común,8.18,2,4.35,Tienda física,16.36,8.7,7.66
+2025-05-28,Pokémon,Caja de entrenador élite,Caja,Común,32.51,1,19.44,Tienda física,32.51,19.44,13.069999999999997
+2025-05-28,Pokémon,Fundas Pokémon,Accesorio,Común,5.89,3,3.8,Tienda física,17.669999999999998,11.399999999999999,6.27
+2025-05-28,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,6.51,6,3.7,Online,39.06,22.200000000000003,16.86
+2025-05-29,Pokémon,Fundas Pokémon,Accesorio,Común,10.0,4,6.27,Online,40.0,25.08,14.920000000000002
+2025-05-30,Lorcana,Sobre de Lorcana,Sobre,Común,5.32,6,3.03,Tienda física,31.92,18.18,13.740000000000002
+2025-05-30,Magic: The Gathering,Fundas Magic,Accesorio,Común,6.56,4,4.41,Tienda física,26.24,17.64,8.599999999999998
+2025-05-31,Lorcana,Caja de inicio,Caja,Común,43.62,3,31.36,Tienda física,130.85999999999999,94.08,36.77999999999999
+2025-05-31,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,7.8,3,5.47,Tienda física,23.4,16.41,6.989999999999998
+2025-05-31,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,6.08,4,3.23,Tienda física,24.32,12.92,11.4
+2025-05-31,Pokémon,Fundas Pokémon,Accesorio,Poco común,6.71,2,4.64,Tienda física,13.42,9.28,4.140000000000001
+2025-06-01,Pokémon,Caja de entrenador élite,Caja,Común,33.95,2,17.72,Tienda física,67.9,35.44,32.46000000000001
+2025-06-01,Lorcana,Caja de inicio,Caja,Común,58.62,1,37.86,Online,58.62,37.86,20.759999999999998
+2025-06-01,Magic: The Gathering,Bundle,Caja,Común,41.53,3,28.88,Tienda física,124.59,86.64,37.95
+2025-06-01,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,11.8,3,8.68,Online,35.400000000000006,26.04,9.360000000000007
+2025-06-01,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,10.96,1,6.03,Tienda física,10.96,6.03,4.930000000000001
+2025-06-02,Lorcana,Fundas Lorcana,Accesorio,Común,13.81,4,9.24,Online,55.24,36.96,18.28
+2025-06-02,Pokémon,Charizard individual,Carta individual,Poco común,17.34,2,12.18,Online,34.68,24.36,10.32
+2025-06-03,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,19.92,2,11.26,Tienda física,39.84,22.52,17.320000000000004
+2025-06-03,Magic: The Gathering,Sobre de expansión,Sobre,Común,7.47,4,3.87,Tienda física,29.88,15.48,14.399999999999999
+2025-06-04,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,9.91,4,6.24,Online,39.64,24.96,14.68
+2025-06-05,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.18,6,2.66,Tienda física,31.08,15.96,15.119999999999997
+2025-06-06,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,6.62,7,4.43,Tienda física,46.34,31.009999999999998,15.330000000000005
+2025-06-07,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,12.92,2,8.64,Online,25.84,17.28,8.559999999999999
+2025-06-07,Pokémon,Fundas Pokémon,Accesorio,Poco común,13.22,4,8.55,Tienda física,52.88,34.2,18.68
+2025-06-07,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,22.74,1,13.88,Tienda física,22.74,13.88,8.859999999999998
+2025-06-09,Pokémon,Fundas Pokémon,Accesorio,Poco común,5.18,3,3.26,Tienda física,15.54,9.78,5.76
+2025-06-09,Pokémon,Caja de entrenador élite,Caja,Ultra rara,17.62,3,11.52,Tienda física,52.86,34.56,18.299999999999997
+2025-06-09,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,7.54,8,4.88,Tienda física,60.32,39.04,21.28
+2025-06-09,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,2.97,3,1.86,Tienda física,8.91,5.58,3.33
+2025-06-09,Lorcana,Sobre de Lorcana,Sobre,Común,4.53,6,2.92,Tienda física,27.18,17.52,9.66
+2025-06-09,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Ultra rara,5.06,8,2.99,Tienda física,40.48,23.92,16.559999999999995
+2025-06-10,Pokémon,Charizard individual,Carta individual,Ultra rara,20.02,1,12.21,Tienda física,20.02,12.21,7.809999999999999
+2025-06-10,Pokémon,Caja de entrenador élite,Caja,Común,58.47,1,43.43,Tienda física,58.47,43.43,15.04
+2025-06-10,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.05,2,3.65,Online,10.1,7.3,2.8
+2025-06-10,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,8.75,3,5.61,Online,26.25,16.830000000000002,9.419999999999998
+2025-06-11,Magic: The Gathering,Sobre de expansión,Sobre,Ultra rara,3.86,4,2.11,Online,15.44,8.44,7.0
+2025-06-11,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,5.05,7,3.74,Online,35.35,26.18,9.170000000000002
+2025-06-12,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,14.19,3,9.98,Online,42.57,29.94,12.629999999999999
+2025-06-12,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,7.28,3,4.65,Online,21.84,13.950000000000001,7.889999999999999
+2025-06-12,Lorcana,Elsa individual,Carta individual,Común,21.65,3,14.32,Online,64.94999999999999,42.96,21.989999999999988
+2025-06-12,Magic: The Gathering,Sobre de expansión,Sobre,Ultra rara,1.7,3,1.07,Online,5.1,3.21,1.8899999999999997
+2025-06-13,Magic: The Gathering,Bundle,Caja,Poco común,33.91,3,16.96,Tienda física,101.72999999999999,50.88,50.84999999999999
+2025-06-13,Pokémon,Sobre Escarlata y Púrpura,Sobre,Ultra rara,7.87,3,5.11,Tienda física,23.61,15.330000000000002,8.279999999999998
+2025-06-13,Lorcana,Fundas Lorcana,Accesorio,Rara,4.59,4,3.17,Tienda física,18.36,12.68,5.68
+2025-06-14,Pokémon,Caja de entrenador élite,Caja,Poco común,39.72,1,22.37,Online,39.72,22.37,17.349999999999998
+2025-06-14,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,29.53,3,17.85,Tienda física,88.59,53.550000000000004,35.04
+2025-06-14,Pokémon,Caja de entrenador élite,Caja,Común,55.73,3,28.61,Tienda física,167.19,85.83,81.36
+2025-06-15,Pokémon,Caja de entrenador élite,Caja,Común,48.19,3,30.69,Tienda física,144.57,92.07000000000001,52.499999999999986
+2025-06-16,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,6.13,4,3.42,Tienda física,24.52,13.68,10.84
+2025-06-16,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,22.24,3,15.78,Online,66.72,47.339999999999996,19.380000000000003
+2025-06-17,Lorcana,Fundas Lorcana,Accesorio,Rara,4.86,1,3.24,Tienda física,4.86,3.24,1.62
+2025-06-17,Pokémon,Charizard individual,Carta individual,Poco común,8.26,1,4.4,Online,8.26,4.4,3.8599999999999994
+2025-06-18,Pokémon,Fundas Pokémon,Accesorio,Común,8.89,3,4.74,Tienda física,26.67,14.22,12.450000000000001
+2025-06-19,Pokémon,Fundas Pokémon,Accesorio,Común,12.59,2,6.69,Tienda física,25.18,13.38,11.799999999999999
+2025-06-19,Yu-Gi-Oh!,Caja de sobres,Caja,Común,34.45,2,22.56,Tienda física,68.9,45.12,23.78000000000001
+2025-06-19,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,4.81,8,3.4,Tienda física,38.48,27.2,11.279999999999998
+2025-06-19,Yu-Gi-Oh!,Caja de sobres,Caja,Ultra rara,28.48,1,16.96,Online,28.48,16.96,11.52
+2025-06-19,Magic: The Gathering,Fundas Magic,Accesorio,Común,9.69,4,6.55,Tienda física,38.76,26.2,12.559999999999999
+2025-06-20,Lorcana,Elsa individual,Carta individual,Ultra rara,19.97,2,11.56,Online,39.94,23.12,16.819999999999997
+2025-06-21,Pokémon,Charizard individual,Carta individual,Ultra rara,21.52,1,11.09,Online,21.52,11.09,10.43
+2025-06-21,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,10.17,1,5.12,Online,10.17,5.12,5.05
+2025-06-21,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,43.97,1,29.31,Online,43.97,29.31,14.66
+2025-06-21,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,7.12,4,5.0,Online,28.48,20.0,8.48
+2025-06-22,Magic: The Gathering,Fundas Magic,Accesorio,Común,7.86,3,4.61,Tienda física,23.580000000000002,13.830000000000002,9.75
+2025-06-22,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,14.32,3,7.25,Online,42.96,21.75,21.21
+2025-06-22,Magic: The Gathering,Bundle,Caja,Rara,43.65,1,22.48,Tienda física,43.65,22.48,21.169999999999998
+2025-06-22,Pokémon,Fundas Pokémon,Accesorio,Común,8.42,1,5.14,Tienda física,8.42,5.14,3.2800000000000002
+2025-06-22,Lorcana,Sobre de Lorcana,Sobre,Común,5.42,2,3.26,Tienda física,10.84,6.52,4.32
+2025-06-23,Pokémon,Charizard individual,Carta individual,Ultra rara,24.46,2,14.14,Tienda física,48.92,28.28,20.64
+2025-06-23,Pokémon,Charizard individual,Carta individual,Ultra rara,12.37,3,9.11,Tienda física,37.11,27.33,9.780000000000001
+2025-06-24,Pokémon,Sobre Escarlata y Púrpura,Sobre,Ultra rara,4.91,1,2.85,Tienda física,4.91,2.85,2.06
+2025-06-25,Yu-Gi-Oh!,Caja de sobres,Caja,Ultra rara,45.27,3,23.18,Tienda física,135.81,69.53999999999999,66.27000000000001
+2025-06-25,Magic: The Gathering,Bundle,Caja,Común,45.98,2,33.9,Online,91.96,67.8,24.159999999999997
+2025-06-26,Magic: The Gathering,Carta individual MTG,Carta individual,Común,23.33,2,14.02,Tienda física,46.66,28.04,18.619999999999997
+2025-06-26,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.91,7,4.4,Online,41.370000000000005,30.800000000000004,10.57
+2025-06-26,Lorcana,Sobre de Lorcana,Sobre,Común,5.12,6,3.72,Online,30.72,22.32,8.399999999999999
+2025-06-26,Lorcana,Elsa individual,Carta individual,Ultra rara,23.75,1,16.36,Tienda física,23.75,16.36,7.390000000000001
+2025-06-27,Pokémon,Fundas Pokémon,Accesorio,Poco común,12.32,1,6.69,Online,12.32,6.69,5.63
+2025-06-27,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,6.41,7,3.4,Tienda física,44.870000000000005,23.8,21.070000000000004
+2025-06-28,Lorcana,Sobre de Lorcana,Sobre,Común,6.35,4,3.62,Tienda física,25.4,14.48,10.919999999999998
+2025-06-28,Pokémon,Charizard individual,Carta individual,Ultra rara,24.07,2,14.71,Tienda física,48.14,29.42,18.72
+2025-06-29,Pokémon,Sobre Escarlata y Púrpura,Sobre,Ultra rara,5.17,3,2.83,Tienda física,15.51,8.49,7.02
+2025-06-29,Magic: The Gathering,Bundle,Caja,Poco común,54.94,3,38.6,Tienda física,164.82,115.80000000000001,49.01999999999998
+2025-06-29,Pokémon,Caja de entrenador élite,Caja,Común,55.65,1,39.99,Online,55.65,39.99,15.659999999999997
+2025-06-30,Lorcana,Caja de inicio,Caja,Rara,42.08,1,22.58,Online,42.08,22.58,19.5
+2025-06-30,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,10.53,1,6.27,Online,10.53,6.27,4.26
+2025-07-01,Pokémon,Fundas Pokémon,Accesorio,Rara,6.24,4,3.28,Online,24.96,13.12,11.840000000000002
+2025-07-02,Pokémon,Fundas Pokémon,Accesorio,Común,12.0,1,8.02,Tienda física,12.0,8.02,3.9800000000000004
+2025-07-03,Pokémon,Caja de entrenador élite,Caja,Común,49.44,1,29.1,Tienda física,49.44,29.1,20.339999999999996
+2025-07-04,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,15.87,2,9.97,Tienda física,31.74,19.94,11.799999999999997
+2025-07-05,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,4.71,4,3.47,Tienda física,18.84,13.88,4.959999999999999
+2025-07-05,Yu-Gi-Oh!,Caja de sobres,Caja,Común,50.99,1,32.47,Tienda física,50.99,32.47,18.520000000000003
+2025-07-05,Pokémon,Fundas Pokémon,Accesorio,Rara,9.01,3,6.18,Tienda física,27.03,18.54,8.490000000000002
+2025-07-06,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,4.32,2,3.19,Online,8.64,6.38,2.2600000000000007
+2025-07-06,Lorcana,Caja de inicio,Caja,Rara,40.96,2,22.51,Tienda física,81.92,45.02,36.9
+2025-07-06,Magic: The Gathering,Bundle,Caja,Rara,42.63,1,24.85,Online,42.63,24.85,17.78
+2025-07-06,Pokémon,Charizard individual,Carta individual,Rara,23.02,3,15.54,Online,69.06,46.62,22.440000000000005
+2025-07-07,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,5.42,2,3.4,Online,10.84,6.8,4.04
+2025-07-07,Pokémon,Fundas Pokémon,Accesorio,Poco común,9.43,4,7.02,Tienda física,37.72,28.08,9.64
+2025-07-07,Pokémon,Fundas Pokémon,Accesorio,Poco común,8.59,4,6.0,Tienda física,34.36,24.0,10.36
+2025-07-08,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,3.91,5,2.63,Tienda física,19.55,13.149999999999999,6.400000000000002
+2025-07-08,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Ultra rara,4.84,1,3.47,Online,4.84,3.47,1.3699999999999997
+2025-07-09,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,18.15,2,12.21,Tienda física,36.3,24.42,11.879999999999995
+2025-07-09,Lorcana,Sobre de Lorcana,Sobre,Común,6.93,3,4.15,Online,20.79,12.450000000000001,8.339999999999998
+2025-07-09,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,4.33,1,3.08,Online,4.33,3.08,1.25
+2025-07-09,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,8.24,3,5.36,Tienda física,24.72,16.080000000000002,8.639999999999997
+2025-07-09,Lorcana,Elsa individual,Carta individual,Poco común,10.58,2,7.73,Tienda física,21.16,15.46,5.699999999999999
+2025-07-09,Magic: The Gathering,Sobre de expansión,Sobre,Común,6.05,3,3.16,Tienda física,18.15,9.48,8.669999999999998
+2025-07-10,Pokémon,Caja de entrenador élite,Caja,Común,47.21,3,25.25,Tienda física,141.63,75.75,65.88
+2025-07-10,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,12.65,1,6.88,Tienda física,12.65,6.88,5.7700000000000005
+2025-07-10,Pokémon,Fundas Pokémon,Accesorio,Rara,8.18,2,4.24,Online,16.36,8.48,7.879999999999999
+2025-07-11,Lorcana,Sobre de Lorcana,Sobre,Poco común,7.11,4,4.47,Tienda física,28.44,17.88,10.560000000000002
+2025-07-11,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.58,8,3.36,Tienda física,44.64,26.88,17.76
+2025-07-11,Pokémon,Fundas Pokémon,Accesorio,Común,7.53,1,5.2,Tienda física,7.53,5.2,2.33
+2025-07-11,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.66,1,3.63,Tienda física,5.66,3.63,2.0300000000000002
+2025-07-11,Pokémon,Charizard individual,Carta individual,Ultra rara,19.92,3,14.04,Tienda física,59.760000000000005,42.12,17.640000000000008
+2025-07-11,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,8.77,2,5.21,Online,17.54,10.42,7.119999999999999
+2025-07-13,Pokémon,Charizard individual,Carta individual,Ultra rara,14.4,1,8.11,Tienda física,14.4,8.11,6.290000000000001
+2025-07-13,Magic: The Gathering,Sobre de expansión,Sobre,Común,7.5,8,5.59,Tienda física,60.0,44.72,15.280000000000001
+2025-07-14,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,37.17,2,22.15,Online,74.34,44.3,30.040000000000006
+2025-07-15,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,20.41,3,11.33,Tienda física,61.230000000000004,33.99,27.240000000000002
+2025-07-15,Magic: The Gathering,Fundas Magic,Accesorio,Rara,13.74,3,9.73,Online,41.22,29.19,12.029999999999998
+2025-07-16,Magic: The Gathering,Sobre de expansión,Sobre,Común,7.74,8,4.47,Online,61.92,35.76,26.160000000000004
+2025-07-16,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Ultra rara,11.57,1,5.9,Tienda física,11.57,5.9,5.67
+2025-07-17,Magic: The Gathering,Carta individual MTG,Carta individual,Común,25.25,3,13.65,Tienda física,75.75,40.95,34.8
+2025-07-17,Magic: The Gathering,Bundle,Caja,Común,39.71,3,24.24,Tienda física,119.13,72.72,46.41
+2025-07-17,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.43,5,2.77,Tienda física,27.15,13.85,13.299999999999999
+2025-07-18,Magic: The Gathering,Carta individual MTG,Carta individual,Común,22.05,2,15.07,Tienda física,44.1,30.14,13.96
+2025-07-20,Pokémon,Charizard individual,Carta individual,Rara,11.62,2,8.54,Tienda física,23.24,17.08,6.16
+2025-07-20,Yu-Gi-Oh!,Caja de sobres,Caja,Común,30.74,1,18.25,Tienda física,30.74,18.25,12.489999999999998
+2025-07-20,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,12.24,1,6.44,Tienda física,12.24,6.44,5.8
+2025-07-21,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,7.17,4,4.26,Tienda física,28.68,17.04,11.64
+2025-07-21,Pokémon,Fundas Pokémon,Accesorio,Común,10.88,4,5.58,Tienda física,43.52,22.32,21.200000000000003
+2025-07-21,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,8.36,2,5.64,Tienda física,16.72,11.28,5.4399999999999995
+2025-07-22,Magic: The Gathering,Bundle,Caja,Común,46.94,2,26.4,Tienda física,93.88,52.8,41.08
+2025-07-22,Pokémon,Caja de entrenador élite,Caja,Común,30.6,1,18.76,Tienda física,30.6,18.76,11.84
+2025-07-23,Magic: The Gathering,Sobre de expansión,Sobre,Rara,4.12,5,2.66,Online,20.6,13.3,7.300000000000001
+2025-07-24,Pokémon,Fundas Pokémon,Accesorio,Ultra rara,8.0,3,4.6,Online,24.0,13.799999999999999,10.200000000000001
+2025-07-25,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,6.62,2,4.89,Tienda física,13.24,9.78,3.460000000000001
+2025-07-25,Pokémon,Fundas Pokémon,Accesorio,Poco común,6.82,2,3.98,Tienda física,13.64,7.96,5.680000000000001
+2025-07-26,Magic: The Gathering,Fundas Magic,Accesorio,Rara,9.06,1,5.24,Online,9.06,5.24,3.8200000000000003
+2025-07-26,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,12.38,4,9.0,Online,49.52,36.0,13.520000000000003
+2025-07-27,Magic: The Gathering,Fundas Magic,Accesorio,Rara,11.25,1,6.77,Tienda física,11.25,6.77,4.48
+2025-07-27,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,6.24,2,3.56,Tienda física,12.48,7.12,5.36
+2025-07-27,Magic: The Gathering,Fundas Magic,Accesorio,Común,7.61,3,5.3,Online,22.830000000000002,15.899999999999999,6.930000000000003
+2025-07-31,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,53.07,2,34.78,Tienda física,106.14,69.56,36.58
+2025-08-01,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Poco común,19.68,1,14.68,Tienda física,19.68,14.68,5.0
+2025-08-01,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,4.14,4,3.02,Tienda física,16.56,12.08,4.479999999999999
+2025-08-02,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,19.67,2,14.02,Tienda física,39.34,28.04,11.300000000000004
+2025-08-03,Pokémon,Charizard individual,Carta individual,Rara,16.05,3,8.3,Tienda física,48.150000000000006,24.900000000000002,23.250000000000004
+2025-08-03,Pokémon,Fundas Pokémon,Accesorio,Ultra rara,11.45,3,6.9,Tienda física,34.349999999999994,20.700000000000003,13.649999999999991
+2025-08-03,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,3.5,5,2.2,Online,17.5,11.0,6.5
+2025-08-03,Pokémon,Fundas Pokémon,Accesorio,Rara,7.86,1,5.89,Tienda física,7.86,5.89,1.9700000000000006
+2025-08-03,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,4.26,5,2.23,Online,21.299999999999997,11.15,10.149999999999997
+2025-08-04,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,6.58,2,4.46,Tienda física,13.16,8.92,4.24
+2025-08-05,Magic: The Gathering,Fundas Magic,Accesorio,Común,7.3,3,4.88,Tienda física,21.9,14.64,7.259999999999998
+2025-08-05,Magic: The Gathering,Fundas Magic,Accesorio,Rara,13.29,1,6.97,Online,13.29,6.97,6.319999999999999
+2025-08-05,Pokémon,Caja de entrenador élite,Caja,Común,50.62,2,30.44,Tienda física,101.24,60.88,40.35999999999999
+2025-08-05,Lorcana,Elsa individual,Carta individual,Ultra rara,15.14,1,10.21,Tienda física,15.14,10.21,4.93
+2025-08-05,Pokémon,Fundas Pokémon,Accesorio,Común,11.61,1,6.35,Online,11.61,6.35,5.26
+2025-08-05,Pokémon,Fundas Pokémon,Accesorio,Poco común,11.11,3,6.13,Tienda física,33.33,18.39,14.939999999999998
+2025-08-06,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,4.65,6,2.67,Online,27.900000000000002,16.02,11.880000000000003
+2025-08-06,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,11.52,1,6.74,Tienda física,11.52,6.74,4.779999999999999
+2025-08-06,Pokémon,Fundas Pokémon,Accesorio,Poco común,14.42,1,9.4,Tienda física,14.42,9.4,5.02
+2025-08-06,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,10.93,2,8.04,Online,21.86,16.08,5.780000000000001
+2025-08-08,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,4.56,7,2.29,Online,31.919999999999998,16.03,15.889999999999997
+2025-08-08,Lorcana,Elsa individual,Carta individual,Ultra rara,11.36,3,7.74,Online,34.08,23.22,10.86
+2025-08-08,Pokémon,Charizard individual,Carta individual,Común,18.9,3,12.85,Tienda física,56.699999999999996,38.55,18.15
+2025-08-08,Pokémon,Charizard individual,Carta individual,Rara,19.03,2,9.9,Tienda física,38.06,19.8,18.26
+2025-08-08,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,27.85,3,20.62,Online,83.55000000000001,61.86,21.690000000000012
+2025-08-08,Pokémon,Fundas Pokémon,Accesorio,Común,7.75,2,4.75,Online,15.5,9.5,6.0
+2025-08-09,Magic: The Gathering,Bundle,Caja,Rara,27.33,2,14.48,Tienda física,54.66,28.96,25.699999999999996
+2025-08-10,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,15.82,2,8.58,Tienda física,31.64,17.16,14.48
+2025-08-10,Pokémon,Fundas Pokémon,Accesorio,Poco común,5.35,2,3.22,Tienda física,10.7,6.44,4.259999999999999
+2025-08-10,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,4.87,2,2.81,Tienda física,9.74,5.62,4.12
+2025-08-11,Pokémon,Caja de entrenador élite,Caja,Común,27.19,3,16.52,Tienda física,81.57000000000001,49.56,32.010000000000005
+2025-08-11,Magic: The Gathering,Fundas Magic,Accesorio,Común,8.45,1,4.32,Tienda física,8.45,4.32,4.129999999999999
+2025-08-11,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,17.83,3,10.59,Tienda física,53.489999999999995,31.77,21.719999999999995
+2025-08-11,Pokémon,Fundas Pokémon,Accesorio,Poco común,9.34,3,6.26,Tienda física,28.02,18.78,9.239999999999998
+2025-08-12,Pokémon,Charizard individual,Carta individual,Rara,19.6,2,12.17,Tienda física,39.2,24.34,14.860000000000003
+2025-08-12,Pokémon,Fundas Pokémon,Accesorio,Poco común,10.69,2,7.93,Tienda física,21.38,15.86,5.52
+2025-08-12,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,17.69,2,10.77,Tienda física,35.38,21.54,13.840000000000003
+2025-08-12,Yu-Gi-Oh!,Caja de sobres,Caja,Común,26.63,1,14.99,Tienda física,26.63,14.99,11.639999999999999
+2025-08-13,Magic: The Gathering,Bundle,Caja,Ultra rara,65.7,1,34.83,Tienda física,65.7,34.83,30.870000000000005
+2025-08-13,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,5.51,3,2.83,Tienda física,16.53,8.49,8.040000000000001
+2025-08-13,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,5.65,4,3.26,Online,22.6,13.04,9.560000000000002
+2025-08-14,Pokémon,Fundas Pokémon,Accesorio,Rara,8.92,1,5.67,Tienda física,8.92,5.67,3.25
+2025-08-14,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,16.55,1,9.99,Online,16.55,9.99,6.5600000000000005
+2025-08-15,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,43.4,3,23.98,Tienda física,130.2,71.94,58.25999999999999
+2025-08-15,Pokémon,Fundas Pokémon,Accesorio,Poco común,9.23,3,5.57,Tienda física,27.69,16.71,10.98
+2025-08-15,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,13.8,2,8.85,Online,27.6,17.7,9.900000000000002
+2025-08-15,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,5.05,2,3.71,Online,10.1,7.42,2.6799999999999997
+2025-08-16,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,6.72,8,3.56,Tienda física,53.76,28.48,25.279999999999998
+2025-08-17,Lorcana,Sobre de Lorcana,Sobre,Ultra rara,5.32,5,3.13,Online,26.6,15.649999999999999,10.950000000000003
+2025-08-17,Pokémon,Fundas Pokémon,Accesorio,Poco común,8.83,1,6.22,Tienda física,8.83,6.22,2.6100000000000003
+2025-08-17,Magic: The Gathering,Bundle,Caja,Rara,38.61,2,25.71,Tienda física,77.22,51.42,25.799999999999997
+2025-08-18,Magic: The Gathering,Fundas Magic,Accesorio,Común,10.11,3,7.08,Tienda física,30.33,21.240000000000002,9.089999999999996
+2025-08-18,Pokémon,Caja de entrenador élite,Caja,Común,43.09,1,30.29,Online,43.09,30.29,12.800000000000004
+2025-08-19,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,10.95,1,6.58,Online,10.95,6.58,4.369999999999999
+2025-08-19,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,3.64,1,1.91,Online,3.64,1.91,1.7300000000000002
+2025-08-19,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,7.11,4,4.52,Online,28.44,18.08,10.360000000000003
+2025-08-19,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,6.41,6,4.8,Tienda física,38.46,28.799999999999997,9.660000000000004
+2025-08-21,Pokémon,Caja de entrenador élite,Caja,Poco común,45.0,3,25.13,Tienda física,135.0,75.39,59.61
+2025-08-21,Magic: The Gathering,Sobre de expansión,Sobre,Rara,4.97,3,3.5,Tienda física,14.91,10.5,4.41
+2025-08-21,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,14.48,2,8.64,Tienda física,28.96,17.28,11.68
+2025-08-21,Pokémon,Fundas Pokémon,Accesorio,Poco común,10.92,4,5.68,Tienda física,43.68,22.72,20.96
+2025-08-21,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,6.94,6,4.28,Online,41.64,25.68,15.96
+2025-08-21,Lorcana,Elsa individual,Carta individual,Rara,9.86,3,6.78,Tienda física,29.58,20.34,9.239999999999998
+2025-08-22,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,55.83,2,40.45,Online,111.66,80.9,30.75999999999999
+2025-08-23,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,40.63,2,23.48,Tienda física,81.26,46.96,34.300000000000004
+2025-08-24,Magic: The Gathering,Sobre de expansión,Sobre,Rara,5.21,4,3.6,Tienda física,20.84,14.4,6.4399999999999995
+2025-08-24,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,4.93,3,3.52,Tienda física,14.79,10.56,4.229999999999999
+2025-08-25,Yu-Gi-Oh!,Caja de sobres,Caja,Común,51.49,2,34.4,Tienda física,102.98,68.8,34.18000000000001
+2025-08-25,Magic: The Gathering,Bundle,Caja,Común,47.43,3,25.41,Online,142.29,76.23,66.05999999999999
+2025-08-25,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,9.0,1,5.77,Online,9.0,5.77,3.2300000000000004
+2025-08-26,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,9.1,3,4.6,Tienda física,27.299999999999997,13.799999999999999,13.499999999999998
+2025-08-26,Magic: The Gathering,Fundas Magic,Accesorio,Rara,7.4,2,5.23,Online,14.8,10.46,4.34
+2025-08-27,Magic: The Gathering,Bundle,Caja,Poco común,38.43,2,24.53,Tienda física,76.86,49.06,27.799999999999997
+2025-08-27,Pokémon,Charizard individual,Carta individual,Ultra rara,20.93,1,11.18,Tienda física,20.93,11.18,9.75
+2025-08-27,Magic: The Gathering,Bundle,Caja,Poco común,38.27,3,28.58,Online,114.81,85.74,29.070000000000007
+2025-08-28,Pokémon,Charizard individual,Carta individual,Ultra rara,11.31,1,5.97,Tienda física,11.31,5.97,5.340000000000001
+2025-08-28,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Poco común,13.0,1,8.61,Tienda física,13.0,8.61,4.390000000000001
+2025-08-29,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,4.31,7,2.78,Tienda física,30.169999999999998,19.459999999999997,10.71
+2025-08-30,Pokémon,Charizard individual,Carta individual,Rara,18.03,2,12.06,Online,36.06,24.12,11.940000000000001
+2025-08-30,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.77,8,3.07,Tienda física,46.16,24.56,21.599999999999998
+2025-08-30,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,8.25,3,4.22,Tienda física,24.75,12.66,12.09
+2025-08-30,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,7.49,2,5.02,Online,14.98,10.04,4.940000000000001
+2025-08-31,Yu-Gi-Oh!,Caja de sobres,Caja,Común,53.7,1,36.97,Online,53.7,36.97,16.730000000000004
+2025-09-01,Pokémon,Charizard individual,Carta individual,Rara,22.77,3,15.27,Tienda física,68.31,45.81,22.5
+2025-09-03,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.67,5,4.06,Tienda física,28.35,20.299999999999997,8.050000000000004
+2025-09-03,Pokémon,Charizard individual,Carta individual,Ultra rara,18.2,1,12.21,Tienda física,18.2,12.21,5.989999999999998
+2025-09-04,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,5.63,7,3.6,Tienda física,39.41,25.2,14.209999999999997
+2025-09-04,Lorcana,Sobre de Lorcana,Sobre,Común,4.39,3,2.92,Online,13.169999999999998,8.76,4.409999999999998
+2025-09-04,Pokémon,Fundas Pokémon,Accesorio,Común,9.0,3,5.6,Tienda física,27.0,16.799999999999997,10.200000000000003
+2025-09-04,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,3.68,1,2.38,Online,3.68,2.38,1.3000000000000003
+2025-09-06,Lorcana,Fundas Lorcana,Accesorio,Poco común,10.19,2,7.03,Online,20.38,14.06,6.3199999999999985
+2025-09-06,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.02,2,2.17,Tienda física,8.04,4.34,3.6999999999999993
+2025-09-07,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,14.49,3,9.96,Tienda física,43.47,29.880000000000003,13.589999999999996
+2025-09-07,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.85,6,4.26,Tienda física,35.099999999999994,25.56,9.539999999999996
+2025-09-07,Pokémon,Caja de entrenador élite,Caja,Común,43.63,2,23.96,Tienda física,87.26,47.92,39.34
+2025-09-08,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,8.02,1,5.03,Tienda física,8.02,5.03,2.9899999999999993
+2025-09-08,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,3.77,6,2.69,Online,22.62,16.14,6.48
+2025-09-09,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,5.94,2,3.08,Tienda física,11.88,6.16,5.720000000000001
+2025-09-09,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,5.9,6,4.28,Online,35.400000000000006,25.68,9.720000000000006
+2025-09-09,Lorcana,Caja de inicio,Caja,Común,45.29,3,27.1,Online,135.87,81.30000000000001,54.56999999999999
+2025-09-09,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,7.4,4,4.44,Tienda física,29.6,17.76,11.84
+2025-09-09,Magic: The Gathering,Bundle,Caja,Común,43.45,2,22.7,Tienda física,86.9,45.4,41.50000000000001
+2025-09-09,Magic: The Gathering,Sobre de expansión,Sobre,Común,7.38,1,5.22,Tienda física,7.38,5.22,2.16
+2025-09-09,Lorcana,Fundas Lorcana,Accesorio,Común,12.08,2,8.78,Tienda física,24.16,17.56,6.600000000000001
+2025-09-10,Pokémon,Caja de entrenador élite,Caja,Común,27.42,3,18.86,Tienda física,82.26,56.58,25.680000000000007
+2025-09-10,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,5.79,8,3.85,Tienda física,46.32,30.8,15.52
+2025-09-10,Lorcana,Fundas Lorcana,Accesorio,Ultra rara,6.12,1,3.94,Tienda física,6.12,3.94,2.18
+2025-09-10,Lorcana,Elsa individual,Carta individual,Ultra rara,14.08,3,7.78,Online,42.24,23.34,18.900000000000002
+2025-09-10,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,12.04,1,6.72,Tienda física,12.04,6.72,5.319999999999999
+2025-09-11,Pokémon,Caja de entrenador élite,Caja,Común,31.86,1,16.57,Tienda física,31.86,16.57,15.29
+2025-09-11,Pokémon,Caja de entrenador élite,Caja,Poco común,50.19,2,32.0,Tienda física,100.38,64.0,36.379999999999995
+2025-09-11,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.68,6,3.66,Tienda física,34.08,21.96,12.119999999999997
+2025-09-12,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,12.15,3,8.41,Tienda física,36.45,25.23,11.220000000000002
+2025-09-12,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,4.78,2,2.53,Online,9.56,5.06,4.500000000000001
+2025-09-12,Magic: The Gathering,Bundle,Caja,Poco común,43.81,1,26.16,Tienda física,43.81,26.16,17.650000000000002
+2025-09-13,Pokémon,Fundas Pokémon,Accesorio,Común,10.58,4,7.61,Online,42.32,30.44,11.879999999999999
+2025-09-13,Pokémon,Fundas Pokémon,Accesorio,Común,5.94,4,3.25,Tienda física,23.76,13.0,10.760000000000002
+2025-09-14,Magic: The Gathering,Bundle,Caja,Ultra rara,37.02,1,20.18,Tienda física,37.02,20.18,16.840000000000003
+2025-09-14,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,9.34,1,5.95,Tienda física,9.34,5.95,3.3899999999999997
+2025-09-15,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,13.47,3,8.61,Tienda física,40.410000000000004,25.83,14.580000000000005
+2025-09-15,Magic: The Gathering,Fundas Magic,Accesorio,Rara,6.63,1,4.02,Tienda física,6.63,4.02,2.6100000000000003
+2025-09-16,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,5.62,5,3.66,Online,28.1,18.3,9.8
+2025-09-16,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.37,4,2.88,Tienda física,17.48,11.52,5.960000000000001
+2025-09-16,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Rara,4.57,4,2.91,Tienda física,18.28,11.64,6.640000000000001
+2025-09-16,Pokémon,Charizard individual,Carta individual,Ultra rara,21.65,1,11.84,Tienda física,21.65,11.84,9.809999999999999
+2025-09-16,Pokémon,Charizard individual,Carta individual,Ultra rara,17.14,1,10.77,Tienda física,17.14,10.77,6.370000000000001
+2025-09-17,Magic: The Gathering,Carta individual MTG,Carta individual,Común,18.99,2,11.52,Tienda física,37.98,23.04,14.939999999999998
+2025-09-17,Pokémon,Charizard individual,Carta individual,Poco común,19.48,3,11.19,Tienda física,58.44,33.57,24.869999999999997
+2025-09-18,Lorcana,Fundas Lorcana,Accesorio,Poco común,5.57,2,2.97,Tienda física,11.14,5.94,5.2
+2025-09-19,Pokémon,Charizard individual,Carta individual,Común,14.25,1,9.99,Tienda física,14.25,9.99,4.26
+2025-09-20,Magic: The Gathering,Bundle,Caja,Ultra rara,43.41,3,27.85,Online,130.23,83.55000000000001,46.67999999999998
+2025-09-21,Magic: The Gathering,Fundas Magic,Accesorio,Común,10.63,4,5.8,Online,42.52,23.2,19.320000000000004
+2025-09-21,Magic: The Gathering,Sobre de expansión,Sobre,Común,6.59,8,4.34,Tienda física,52.72,34.72,18.0
+2025-09-21,Yu-Gi-Oh!,Caja de sobres,Caja,Común,45.62,1,23.93,Tienda física,45.62,23.93,21.689999999999998
+2025-09-21,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,3.11,4,1.93,Tienda física,12.44,7.72,4.72
+2025-09-21,Lorcana,Fundas Lorcana,Accesorio,Rara,6.24,2,4.49,Tienda física,12.48,8.98,3.5
+2025-09-22,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.56,8,3.96,Online,44.48,31.68,12.799999999999997
+2025-09-22,Lorcana,Sobre de Lorcana,Sobre,Común,4.59,3,2.99,Online,13.77,8.97,4.799999999999999
+2025-09-24,Magic: The Gathering,Bundle,Caja,Rara,48.99,2,28.73,Tienda física,97.98,57.46,40.52
+2025-09-24,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,3.68,4,2.07,Tienda física,14.72,8.28,6.440000000000001
+2025-09-25,Lorcana,Fundas Lorcana,Accesorio,Poco común,11.77,3,8.7,Online,35.31,26.099999999999998,9.210000000000004
+2025-09-25,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,7.06,7,5.14,Tienda física,49.419999999999995,35.98,13.439999999999998
+2025-09-25,Yu-Gi-Oh!,Caja de sobres,Caja,Común,49.68,3,33.89,Online,149.04,101.67,47.36999999999999
+2025-09-25,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,6.24,2,3.32,Online,12.48,6.64,5.840000000000001
+2025-09-25,Pokémon,Charizard individual,Carta individual,Común,24.58,2,17.28,Tienda física,49.16,34.56,14.599999999999994
+2025-09-26,Lorcana,Sobre de Lorcana,Sobre,Común,7.18,7,4.52,Online,50.26,31.639999999999997,18.62
+2025-09-27,Magic: The Gathering,Fundas Magic,Accesorio,Común,11.94,2,8.63,Online,23.88,17.26,6.619999999999997
+2025-09-28,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,17.56,2,10.98,Tienda física,35.12,21.96,13.159999999999997
+2025-09-28,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,3.47,7,2.42,Tienda física,24.290000000000003,16.939999999999998,7.350000000000005
+2025-09-28,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,11.03,1,7.37,Tienda física,11.03,7.37,3.6599999999999993
+2025-09-28,Lorcana,Sobre de Lorcana,Sobre,Rara,3.6,2,2.16,Online,7.2,4.32,2.88
+2025-09-29,Pokémon,Caja de entrenador élite,Caja,Poco común,40.0,1,29.21,Tienda física,40.0,29.21,10.79
+2025-09-29,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,11.86,3,6.7,Tienda física,35.58,20.1,15.479999999999997
+2025-09-30,Magic: The Gathering,Sobre de expansión,Sobre,Ultra rara,5.44,7,3.05,Tienda física,38.080000000000005,21.349999999999998,16.730000000000008
+2025-09-30,Pokémon,Fundas Pokémon,Accesorio,Rara,9.79,1,6.47,Tienda física,9.79,6.47,3.3199999999999994
+2025-10-01,Yu-Gi-Oh!,Caja de sobres,Caja,Común,51.49,3,33.79,Online,154.47,101.37,53.099999999999994
+2025-10-02,Yu-Gi-Oh!,Caja de sobres,Caja,Común,23.95,1,17.24,Tienda física,23.95,17.24,6.710000000000001
+2025-10-02,Magic: The Gathering,Bundle,Caja,Común,23.51,2,16.63,Tienda física,47.02,33.26,13.760000000000005
+2025-10-04,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,11.42,2,8.44,Online,22.84,16.88,5.960000000000001
+2025-10-04,Magic: The Gathering,Fundas Magic,Accesorio,Rara,10.46,1,5.86,Tienda física,10.46,5.86,4.6000000000000005
+2025-10-04,Pokémon,Fundas Pokémon,Accesorio,Rara,8.06,4,4.14,Tienda física,32.24,16.56,15.680000000000003
+2025-10-04,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,3.96,8,2.02,Online,31.68,16.16,15.52
+2025-10-05,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,24.28,1,16.6,Online,24.28,16.6,7.68
+2025-10-06,Yu-Gi-Oh!,Caja de sobres,Caja,Ultra rara,51.07,1,32.88,Tienda física,51.07,32.88,18.189999999999998
+2025-10-06,Pokémon,Charizard individual,Carta individual,Ultra rara,14.88,1,9.0,Tienda física,14.88,9.0,5.880000000000001
+2025-10-07,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Poco común,19.92,3,11.94,Tienda física,59.760000000000005,35.82,23.940000000000005
+2025-10-07,Lorcana,Elsa individual,Carta individual,Poco común,25.6,3,15.45,Tienda física,76.80000000000001,46.349999999999994,30.450000000000017
+2025-10-07,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.73,8,3.36,Online,37.84,26.88,10.960000000000004
+2025-10-07,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.91,7,3.73,Online,41.370000000000005,26.11,15.260000000000005
+2025-10-07,Pokémon,Charizard individual,Carta individual,Ultra rara,16.54,2,9.54,Tienda física,33.08,19.08,14.0
+2025-10-08,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,3.74,2,1.96,Online,7.48,3.92,3.5600000000000005
+2025-10-09,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,17.19,1,12.86,Tienda física,17.19,12.86,4.330000000000002
+2025-10-10,Lorcana,Elsa individual,Carta individual,Común,21.23,3,10.65,Online,63.69,31.950000000000003,31.739999999999995
+2025-10-10,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,53.83,3,36.9,Tienda física,161.49,110.69999999999999,50.79000000000002
+2025-10-10,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,18.83,2,9.91,Tienda física,37.66,19.82,17.839999999999996
+2025-10-10,Lorcana,Elsa individual,Carta individual,Ultra rara,17.01,1,11.84,Tienda física,17.01,11.84,5.170000000000002
+2025-10-10,Magic: The Gathering,Fundas Magic,Accesorio,Rara,9.34,1,4.89,Online,9.34,4.89,4.45
+2025-10-11,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.93,2,2.69,Tienda física,9.86,5.38,4.4799999999999995
+2025-10-11,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,6.98,2,3.87,Tienda física,13.96,7.74,6.220000000000001
+2025-10-11,Lorcana,Fundas Lorcana,Accesorio,Poco común,9.42,4,5.75,Online,37.68,23.0,14.68
+2025-10-11,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,50.12,3,31.32,Tienda física,150.35999999999999,93.96000000000001,56.39999999999998
+2025-10-12,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,8.93,1,5.11,Online,8.93,5.11,3.8199999999999994
+2025-10-12,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,5.98,4,3.22,Tienda física,23.92,12.88,11.040000000000001
+2025-10-13,Lorcana,Fundas Lorcana,Accesorio,Común,9.82,2,6.24,Online,19.64,12.48,7.16
+2025-10-13,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,22.89,1,16.96,Tienda física,22.89,16.96,5.93
+2025-10-13,Lorcana,Sobre de Lorcana,Sobre,Rara,6.4,4,3.91,Tienda física,25.6,15.64,9.96
+2025-10-13,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,32.12,2,19.49,Online,64.24,38.98,25.259999999999998
+2025-10-13,Pokémon,Charizard individual,Carta individual,Ultra rara,15.57,2,9.74,Tienda física,31.14,19.48,11.66
+2025-10-15,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,50.1,2,28.02,Tienda física,100.2,56.04,44.160000000000004
+2025-10-15,Pokémon,Sobre Escarlata y Púrpura,Sobre,Ultra rara,4.37,2,2.54,Tienda física,8.74,5.08,3.66
+2025-10-15,Pokémon,Caja de entrenador élite,Caja,Común,49.05,2,25.47,Tienda física,98.1,50.94,47.16
+2025-10-16,Lorcana,Fundas Lorcana,Accesorio,Poco común,8.77,4,5.76,Online,35.08,23.04,12.04
+2025-10-16,Pokémon,Fundas Pokémon,Accesorio,Común,9.35,2,6.49,Online,18.7,12.98,5.719999999999999
+2025-10-16,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,16.3,3,9.7,Online,48.900000000000006,29.099999999999998,19.800000000000008
+2025-10-16,Lorcana,Caja de inicio,Caja,Rara,43.43,2,25.44,Tienda física,86.86,50.88,35.98
+2025-10-17,Magic: The Gathering,Bundle,Caja,Rara,47.98,3,31.15,Online,143.94,93.44999999999999,50.49000000000001
+2025-10-17,Pokémon,Caja de entrenador élite,Caja,Común,35.74,2,22.97,Online,71.48,45.94,25.540000000000006
+2025-10-19,Magic: The Gathering,Bundle,Caja,Común,59.23,3,38.56,Tienda física,177.69,115.68,62.00999999999999
+2025-10-20,Pokémon,Charizard individual,Carta individual,Ultra rara,22.62,2,13.33,Online,45.24,26.66,18.580000000000002
+2025-10-21,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,2.84,7,2.05,Online,19.88,14.349999999999998,5.530000000000001
+2025-10-21,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,5.81,1,2.93,Tienda física,5.81,2.93,2.8799999999999994
+2025-10-21,Pokémon,Fundas Pokémon,Accesorio,Común,12.48,2,6.74,Online,24.96,13.48,11.48
+2025-10-22,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,5.98,1,3.02,Tienda física,5.98,3.02,2.9600000000000004
+2025-10-23,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,29.1,3,17.03,Online,87.30000000000001,51.09,36.21000000000001
+2025-10-25,Lorcana,Elsa individual,Carta individual,Rara,28.95,2,18.39,Tienda física,57.9,36.78,21.119999999999997
+2025-10-26,Magic: The Gathering,Sobre de expansión,Sobre,Común,4.21,5,3.15,Online,21.05,15.75,5.300000000000001
+2025-10-28,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,33.67,3,22.9,Online,101.01,68.69999999999999,32.31000000000002
+2025-10-28,Pokémon,Charizard individual,Carta individual,Ultra rara,23.38,3,13.42,Online,70.14,40.26,29.880000000000003
+2025-10-29,Pokémon,Charizard individual,Carta individual,Rara,11.95,1,7.42,Online,11.95,7.42,4.529999999999999
+2025-10-29,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,6.81,4,4.37,Tienda física,27.24,17.48,9.759999999999998
+2025-10-30,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,6.67,1,4.89,Online,6.67,4.89,1.7800000000000002
+2025-10-30,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,8.54,2,5.35,Tienda física,17.08,10.7,6.379999999999999
+2025-10-30,Lorcana,Elsa individual,Carta individual,Ultra rara,17.92,1,10.72,Tienda física,17.92,10.72,7.200000000000001
+2025-10-31,Lorcana,Sobre de Lorcana,Sobre,Común,6.8,1,4.42,Tienda física,6.8,4.42,2.38
+2025-10-31,Magic: The Gathering,Fundas Magic,Accesorio,Común,10.65,1,7.53,Online,10.65,7.53,3.12
+2025-10-31,Pokémon,Fundas Pokémon,Accesorio,Rara,10.7,2,6.86,Online,21.4,13.72,7.679999999999998
+2025-10-31,Pokémon,Sobre Escarlata y Púrpura,Sobre,Ultra rara,4.68,8,3.04,Tienda física,37.44,24.32,13.119999999999997
+2025-10-31,Lorcana,Caja de inicio,Caja,Común,42.1,1,27.07,Tienda física,42.1,27.07,15.030000000000001
+2025-11-01,Pokémon,Charizard individual,Carta individual,Rara,20.66,1,13.68,Tienda física,20.66,13.68,6.98
+2025-11-01,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,10.34,2,5.79,Tienda física,20.68,11.58,9.1
+2025-11-02,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,5.45,1,2.83,Online,5.45,2.83,2.62
+2025-11-02,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,7.31,2,4.92,Tienda física,14.62,9.84,4.779999999999999
+2025-11-02,Pokémon,Fundas Pokémon,Accesorio,Común,7.42,1,4.95,Tienda física,7.42,4.95,2.4699999999999998
+2025-11-03,Magic: The Gathering,Bundle,Caja,Común,33.36,3,21.8,Tienda física,100.08,65.4,34.67999999999999
+2025-11-03,Yu-Gi-Oh!,Caja de sobres,Caja,Común,43.94,2,25.0,Online,87.88,50.0,37.879999999999995
+2025-11-04,Magic: The Gathering,Fundas Magic,Accesorio,Común,9.05,1,5.99,Tienda física,9.05,5.99,3.0600000000000005
+2025-11-04,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.86,2,3.73,Online,11.72,7.46,4.260000000000001
+2025-11-04,Pokémon,Charizard individual,Carta individual,Poco común,21.35,1,11.79,Online,21.35,11.79,9.560000000000002
+2025-11-05,Magic: The Gathering,Bundle,Caja,Rara,31.33,2,22.11,Online,62.66,44.22,18.439999999999998
+2025-11-06,Magic: The Gathering,Fundas Magic,Accesorio,Ultra rara,9.7,1,5.06,Tienda física,9.7,5.06,4.64
+2025-11-06,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,3.68,8,2.34,Tienda física,29.44,18.72,10.720000000000002
+2025-11-07,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,7.35,6,4.44,Tienda física,44.099999999999994,26.64,17.459999999999994
+2025-11-07,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,16.11,2,11.39,Tienda física,32.22,22.78,9.439999999999998
+2025-11-08,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,8.65,3,4.35,Online,25.950000000000003,13.049999999999999,12.900000000000004
+2025-11-08,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.41,8,3.17,Tienda física,43.28,25.36,17.92
+2025-11-09,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,6.6,5,4.11,Tienda física,33.0,20.55,12.45
+2025-11-09,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,10.32,4,5.19,Online,41.28,20.76,20.52
+2025-11-10,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,6.83,4,5.11,Online,27.32,20.44,6.879999999999999
+2025-11-10,Pokémon,Charizard individual,Carta individual,Ultra rara,13.47,1,7.91,Online,13.47,7.91,5.5600000000000005
+2025-11-10,Magic: The Gathering,Fundas Magic,Accesorio,Común,9.82,3,5.25,Online,29.46,15.75,13.71
+2025-11-11,Lorcana,Elsa individual,Carta individual,Ultra rara,19.09,3,11.19,Online,57.269999999999996,33.57,23.699999999999996
+2025-11-11,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,22.72,3,15.51,Tienda física,68.16,46.53,21.629999999999995
+2025-11-12,Pokémon,Fundas Pokémon,Accesorio,Rara,9.27,1,5.59,Tienda física,9.27,5.59,3.6799999999999997
+2025-11-12,Magic: The Gathering,Bundle,Caja,Poco común,35.61,1,19.75,Tienda física,35.61,19.75,15.86
+2025-11-12,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,17.42,3,9.44,Tienda física,52.260000000000005,28.32,23.940000000000005
+2025-11-13,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,7.28,3,4.09,Tienda física,21.84,12.27,9.57
+2025-11-13,Lorcana,Caja de inicio,Caja,Común,61.76,1,40.54,Online,61.76,40.54,21.22
+2025-11-13,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Ultra rara,11.1,4,7.99,Tienda física,44.4,31.96,12.439999999999998
+2025-11-14,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,6.27,7,4.01,Tienda física,43.89,28.07,15.82
+2025-11-14,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,22.13,2,13.74,Tienda física,44.26,27.48,16.779999999999998
+2025-11-14,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,48.55,1,32.64,Tienda física,48.55,32.64,15.909999999999997
+2025-11-15,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,11.93,3,8.8,Online,35.79,26.400000000000002,9.389999999999997
+2025-11-16,Pokémon,Caja de entrenador élite,Caja,Rara,22.26,1,14.33,Tienda física,22.26,14.33,7.9300000000000015
+2025-11-17,Magic: The Gathering,Fundas Magic,Accesorio,Poco común,6.33,2,3.45,Tienda física,12.66,6.9,5.76
+2025-11-17,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,26.6,2,15.85,Online,53.2,31.7,21.500000000000004
+2025-11-18,Pokémon,Charizard individual,Carta individual,Rara,27.21,3,16.28,Tienda física,81.63,48.84,32.78999999999999
+2025-11-19,Magic: The Gathering,Sobre de expansión,Sobre,Común,5.72,2,2.88,Tienda física,11.44,5.76,5.68
+2025-11-19,Yu-Gi-Oh!,Caja de sobres,Caja,Ultra rara,44.22,2,29.25,Online,88.44,58.5,29.939999999999998
+2025-11-19,Magic: The Gathering,Bundle,Caja,Poco común,44.78,3,28.64,Online,134.34,85.92,48.42
+2025-11-20,Pokémon,Fundas Pokémon,Accesorio,Común,10.68,4,8.0,Tienda física,42.72,32.0,10.719999999999999
+2025-11-21,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,6.77,7,4.04,Tienda física,47.39,28.28,19.11
+2025-11-21,Pokémon,Caja de entrenador élite,Caja,Poco común,48.46,3,31.22,Tienda física,145.38,93.66,51.72
+2025-11-21,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,6.92,3,3.93,Tienda física,20.759999999999998,11.790000000000001,8.969999999999997
+2025-11-22,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,17.36,3,9.66,Tienda física,52.08,28.98,23.099999999999998
+2025-11-22,Lorcana,Sobre de Lorcana,Sobre,Común,4.08,6,2.19,Tienda física,24.48,13.14,11.34
+2025-11-23,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,6.35,2,3.52,Tienda física,12.7,7.04,5.659999999999999
+2025-11-23,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Poco común,18.28,1,12.31,Online,18.28,12.31,5.970000000000001
+2025-11-23,Pokémon,Caja de entrenador élite,Caja,Poco común,43.44,3,27.68,Tienda física,130.32,83.03999999999999,47.28
+2025-11-24,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,33.11,1,19.88,Online,33.11,19.88,13.23
+2025-11-25,Pokémon,Caja de entrenador élite,Caja,Rara,43.16,2,29.05,Tienda física,86.32,58.1,28.21999999999999
+2025-11-26,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,5.74,7,4.3,Online,40.18,30.099999999999998,10.080000000000002
+2025-11-26,Magic: The Gathering,Bundle,Caja,Común,31.62,3,22.12,Online,94.86,66.36,28.5
+2025-11-27,Lorcana,Fundas Lorcana,Accesorio,Común,9.41,2,4.96,Online,18.82,9.92,8.9
+2025-11-27,Pokémon,Caja de entrenador élite,Caja,Común,37.85,3,26.52,Online,113.55000000000001,79.56,33.99000000000001
+2025-11-27,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.8,5,3.52,Tienda física,29.0,17.6,11.399999999999999
+2025-12-01,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Común,4.0,5,2.8,Online,20.0,14.0,6.0
+2025-12-02,Yu-Gi-Oh!,Caja de sobres,Caja,Común,50.43,1,32.21,Online,50.43,32.21,18.22
+2025-12-03,Magic: The Gathering,Fundas Magic,Accesorio,Común,7.51,2,5.11,Tienda física,15.02,10.22,4.799999999999999
+2025-12-04,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Poco común,5.89,4,3.4,Tienda física,23.56,13.6,9.959999999999999
+2025-12-04,Yu-Gi-Oh!,Caja de sobres,Caja,Común,11.29,1,7.33,Tienda física,11.29,7.33,3.959999999999999
+2025-12-04,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,19.49,3,9.85,Tienda física,58.47,29.549999999999997,28.92
+2025-12-04,Magic: The Gathering,Bundle,Caja,Poco común,44.41,3,30.14,Tienda física,133.23,90.42,42.80999999999999
+2025-12-05,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,13.05,1,8.87,Tienda física,13.05,8.87,4.1800000000000015
+2025-12-05,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,32.58,2,16.8,Tienda física,65.16,33.6,31.559999999999995
+2025-12-06,Magic: The Gathering,Fundas Magic,Accesorio,Común,6.04,4,3.21,Online,24.16,12.84,11.32
+2025-12-06,Lorcana,Fundas Lorcana,Accesorio,Común,6.6,3,3.43,Online,19.799999999999997,10.290000000000001,9.509999999999996
+2025-12-06,Magic: The Gathering,Carta individual MTG,Carta individual,Poco común,10.13,2,6.37,Tienda física,20.26,12.74,7.520000000000001
+2025-12-06,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,18.71,2,12.79,Tienda física,37.42,25.58,11.840000000000003
+2025-12-07,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Ultra rara,22.31,2,12.13,Tienda física,44.62,24.26,20.359999999999996
+2025-12-07,Lorcana,Fundas Lorcana,Accesorio,Común,14.03,4,8.9,Online,56.12,35.6,20.519999999999996
+2025-12-07,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,12.52,2,9.04,Tienda física,25.04,18.08,6.960000000000001
+2025-12-08,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,4.86,3,3.29,Online,14.580000000000002,9.870000000000001,4.710000000000001
+2025-12-08,Yu-Gi-Oh!,Caja de sobres,Caja,Poco común,57.42,3,31.13,Tienda física,172.26,93.39,78.86999999999999
+2025-12-08,Yu-Gi-Oh!,Caja de sobres,Caja,Rara,57.28,3,31.2,Tienda física,171.84,93.6,78.24000000000001
+2025-12-08,Pokémon,Charizard individual,Carta individual,Ultra rara,20.28,3,15.17,Tienda física,60.84,45.51,15.330000000000005
+2025-12-08,Lorcana,Caja de inicio,Caja,Común,48.94,1,26.55,Tienda física,48.94,26.55,22.389999999999997
+2025-12-08,Lorcana,Sobre de Lorcana,Sobre,Poco común,6.96,6,3.95,Online,41.76,23.700000000000003,18.059999999999995
+2025-12-09,Magic: The Gathering,Carta individual MTG,Carta individual,Rara,33.73,2,24.75,Tienda física,67.46,49.5,17.959999999999994
+2025-12-10,Pokémon,Charizard individual,Carta individual,Ultra rara,17.51,3,11.53,Tienda física,52.53,34.589999999999996,17.940000000000005
+2025-12-10,Magic: The Gathering,Bundle,Caja,Rara,43.76,3,30.41,Tienda física,131.28,91.23,40.05
+2025-12-11,Pokémon,Caja de entrenador élite,Caja,Poco común,46.66,1,26.5,Tienda física,46.66,26.5,20.159999999999997
+2025-12-11,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,6.27,3,3.53,Tienda física,18.81,10.59,8.219999999999999
+2025-12-12,Lorcana,Elsa individual,Carta individual,Ultra rara,16.5,2,9.11,Tienda física,33.0,18.22,14.780000000000001
+2025-12-12,Pokémon,Caja de entrenador élite,Caja,Poco común,25.27,2,13.75,Tienda física,50.54,27.5,23.04
+2025-12-12,Pokémon,Caja de entrenador élite,Caja,Común,35.89,3,20.6,Tienda física,107.67,61.800000000000004,45.87
+2025-12-12,Yu-Gi-Oh!,Dragón Blanco individual,Carta individual,Rara,21.05,2,12.3,Tienda física,42.1,24.6,17.5
+2025-12-12,Pokémon,Fundas Pokémon,Accesorio,Común,8.11,2,5.78,Tienda física,16.22,11.56,4.659999999999998
+2025-12-12,Pokémon,Caja de entrenador élite,Caja,Poco común,56.92,2,33.63,Online,113.84,67.26,46.58
+2025-12-13,Magic: The Gathering,Sobre de expansión,Sobre,Rara,5.8,2,3.97,Tienda física,11.6,7.94,3.6599999999999993
+2025-12-14,Pokémon,Charizard individual,Carta individual,Ultra rara,20.18,3,11.2,Tienda física,60.54,33.599999999999994,26.940000000000005
+2025-12-14,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,7.75,3,5.39,Online,23.25,16.169999999999998,7.080000000000002
+2025-12-14,Magic: The Gathering,Bundle,Caja,Poco común,41.53,1,26.84,Online,41.53,26.84,14.690000000000001
+2025-12-14,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Común,8.34,2,5.79,Online,16.68,11.58,5.1
+2025-12-15,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,4.91,7,3.04,Tienda física,34.370000000000005,21.28,13.090000000000003
+2025-12-15,Pokémon,Charizard individual,Carta individual,Rara,17.18,2,10.79,Tienda física,34.36,21.58,12.780000000000001
+2025-12-15,Lorcana,Elsa individual,Carta individual,Ultra rara,19.26,3,14.34,Tienda física,57.78,43.019999999999996,14.760000000000005
+2025-12-15,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,6.92,3,5.1,Tienda física,20.759999999999998,15.299999999999999,5.459999999999999
+2025-12-15,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,7.56,8,4.93,Tienda física,60.48,39.44,21.04
+2025-12-16,Pokémon,Sobre Escarlata y Púrpura,Sobre,Poco común,5.98,1,3.08,Tienda física,5.98,3.08,2.9000000000000004
+2025-12-17,Yu-Gi-Oh!,Caja de sobres,Caja,Ultra rara,49.94,1,27.98,Online,49.94,27.98,21.959999999999997
+2025-12-17,Pokémon,Fundas Pokémon,Accesorio,Común,10.46,1,6.74,Tienda física,10.46,6.74,3.7200000000000006
+2025-12-18,Pokémon,Caja de entrenador élite,Caja,Rara,41.06,3,22.2,Tienda física,123.18,66.6,56.58000000000001
+2025-12-18,Pokémon,Caja de entrenador élite,Caja,Rara,45.42,1,32.63,Tienda física,45.42,32.63,12.79
+2025-12-20,Pokémon,Fundas Pokémon,Accesorio,Poco común,8.79,3,5.09,Tienda física,26.369999999999997,15.27,11.099999999999998
+2025-12-21,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.57,2,2.98,Tienda física,11.14,5.96,5.180000000000001
+2025-12-21,Pokémon,Caja de entrenador élite,Caja,Rara,39.65,2,24.83,Online,79.3,49.66,29.64
+2025-12-21,Pokémon,Caja de entrenador élite,Caja,Común,43.82,3,21.96,Tienda física,131.46,65.88,65.58000000000001
+2025-12-23,Magic: The Gathering,Sobre de expansión,Sobre,Poco común,5.01,7,2.9,Online,35.07,20.3,14.77
+2025-12-23,Yu-Gi-Oh!,Sobre de expansión Yu-Gi-Oh!,Sobre,Poco común,5.77,6,4.22,Online,34.62,25.32,9.299999999999997
+2025-12-23,Magic: The Gathering,Bundle,Caja,Común,45.71,1,28.81,Tienda física,45.71,28.81,16.900000000000002
+2025-12-24,Magic: The Gathering,Bundle,Caja,Ultra rara,41.61,3,24.39,Online,124.83,73.17,51.66
+2025-12-24,Pokémon,Caja de entrenador élite,Caja,Poco común,49.75,3,25.72,Tienda física,149.25,77.16,72.09
+2025-12-25,Magic: The Gathering,Fundas Magic,Accesorio,Común,3.17,1,2.23,Tienda física,3.17,2.23,0.94
+2025-12-25,Pokémon,Sobre Escarlata y Púrpura,Sobre,Rara,4.89,4,2.74,Online,19.56,10.96,8.599999999999998
+2025-12-26,Magic: The Gathering,Carta individual MTG,Carta individual,Ultra rara,15.74,3,8.05,Online,47.22,24.150000000000002,23.069999999999997
+2025-12-26,Pokémon,Fundas Pokémon,Accesorio,Poco común,13.99,4,9.97,Online,55.96,39.88,16.08
+2025-12-26,Pokémon,Charizard individual,Carta individual,Ultra rara,26.75,3,16.99,Tienda física,80.25,50.97,29.28
+2025-12-26,Magic: The Gathering,Bundle,Caja,Rara,55.1,1,39.56,Online,55.1,39.56,15.54
+2025-12-26,Yu-Gi-Oh!,Fundas Yu-Gi-Oh!,Accesorio,Rara,6.76,3,3.52,Tienda física,20.28,10.56,9.72
+2025-12-27,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,6.5,3,3.76,Tienda física,19.5,11.28,8.22
+2025-12-27,Pokémon,Sobre Escarlata y Púrpura,Sobre,Común,5.66,4,4.16,Tienda física,22.64,16.64,6.0
+2025-12-30,Magic: The Gathering,Sobre de expansión,Sobre,Común,6.04,5,4.09,Tienda física,30.2,20.45,9.75
+2025-12-30,Pokémon,Charizard individual,Carta individual,Rara,13.26,1,8.6,Tienda física,13.26,8.6,4.66
+2025-12-31,Pokémon,Fundas Pokémon,Accesorio,Poco común,11.38,3,8.14,Online,34.14,24.42,9.719999999999999
+2025-12-31,Pokémon,Charizard individual,Carta individual,Rara,20.88,3,14.87,Tienda física,62.64,44.61,18.03
+2025-12-31,Pokémon,Caja de entrenador élite,Caja,Rara,54.3,1,38.91,Online,54.3,38.91,15.39
+2025-12-31,Magic: The Gathering,Bundle,Caja,Común,55.56,3,35.48,Online,166.68,106.44,60.24000000000001

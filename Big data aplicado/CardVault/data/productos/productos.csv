@@ -1,0 +1,501 @@
+﻿producto_id,nombre,juego,tipo,rareza,precio,activo
+PRO00001,Accesorio Magic: The Gathering 1,Magic: The Gathering,accessories,no_aplica,9.95,True
+PRO00002,Sobre Yu-Gi-Oh! 2,Yu-Gi-Oh!,boosters,no_aplica,10.25,True
+PRO00003,Accesorio Disney Lorcana 3,Disney Lorcana,accessories,no_aplica,33.94,True
+PRO00004,Sobre One Piece Card Game 4,One Piece Card Game,boosters,no_aplica,5.29,True
+PRO00005,Accesorio Pokemon 5,Pokemon,accessories,no_aplica,29.96,True
+PRO00006,Sobre Disney Lorcana 6,Disney Lorcana,boosters,no_aplica,3.46,False
+PRO00007,Espadachin Mago 7,Disney Lorcana,singles,secreta,28.63,True
+PRO00008,Sobre One Piece Card Game 8,One Piece Card Game,boosters,no_aplica,10.83,True
+PRO00009,Guerrero Invocador 9,Yu-Gi-Oh!,singles,comun,28.91,False
+PRO00010,Sobre Magic: The Gathering 10,Magic: The Gathering,boosters,no_aplica,6.57,True
+PRO00011,Baraja Disney Lorcana 11,Disney Lorcana,decks,no_aplica,37.59,False
+PRO00012,Baraja One Piece Card Game 12,One Piece Card Game,decks,no_aplica,22.18,True
+PRO00013,Accesorio Disney Lorcana 13,Disney Lorcana,accessories,no_aplica,17.38,False
+PRO00014,Sobre Yu-Gi-Oh! 14,Yu-Gi-Oh!,boosters,no_aplica,6.34,False
+PRO00015,Sobre Pokemon 15,Pokemon,boosters,no_aplica,9.67,True
+PRO00016,Accesorio Yu-Gi-Oh! 16,Yu-Gi-Oh!,accessories,no_aplica,11.74,True
+PRO00017,Sobre Yu-Gi-Oh! 17,Yu-Gi-Oh!,boosters,no_aplica,6.42,True
+PRO00018,Baraja One Piece Card Game 18,One Piece Card Game,decks,no_aplica,20.49,False
+PRO00019,Accesorio One Piece Card Game 19,One Piece Card Game,accessories,no_aplica,7.55,True
+PRO00020,Sobre Magic: The Gathering 20,Magic: The Gathering,boosters,no_aplica,9.48,False
+PRO00021,Coloso Dragon 21,Magic: The Gathering,singles,comun,125.94,True
+PRO00022,Accesorio Pokemon 22,Pokemon,accessories,no_aplica,6.54,True
+PRO00023,Sobre Pokemon 23,Pokemon,boosters,no_aplica,3.08,False
+PRO00024,Explorador Rey 24,Yu-Gi-Oh!,singles,secreta,100.18,False
+PRO00025,Dragon Coloso 25,One Piece Card Game,singles,comun,82.97,True
+PRO00026,Baraja Disney Lorcana 26,Disney Lorcana,decks,no_aplica,29.68,True
+PRO00027,Accesorio Pokemon 27,Pokemon,accessories,no_aplica,28.6,True
+PRO00028,Coloso Caballero 28,Pokemon,singles,secreta,36.52,True
+PRO00029,Baraja Yu-Gi-Oh! 29,Yu-Gi-Oh!,decks,no_aplica,38.23,True
+PRO00030,Accesorio Yu-Gi-Oh! 30,Yu-Gi-Oh!,accessories,no_aplica,17.15,True
+PRO00031,Baraja Magic: The Gathering 31,Magic: The Gathering,decks,no_aplica,34.57,True
+PRO00032,Fenix Fenix 32,Pokemon,singles,ultra_rara,56.89,True
+PRO00033,Sobre Pokemon 33,Pokemon,boosters,no_aplica,3.74,False
+PRO00034,Invocador Coloso 34,Yu-Gi-Oh!,singles,poco_comun,137.91,True
+PRO00035,Accesorio Disney Lorcana 35,Disney Lorcana,accessories,no_aplica,10.95,True
+PRO00036,Caballero Invocador 36,Yu-Gi-Oh!,singles,comun,127.64,True
+PRO00037,Sobre Disney Lorcana 37,Disney Lorcana,boosters,no_aplica,9.77,False
+PRO00038,Baraja Pokemon 38,Pokemon,decks,no_aplica,17.36,True
+PRO00039,Accesorio Disney Lorcana 39,Disney Lorcana,accessories,no_aplica,24.34,True
+PRO00040,Sobre One Piece Card Game 40,One Piece Card Game,boosters,no_aplica,10.11,True
+PRO00041,Baraja Disney Lorcana 41,Disney Lorcana,decks,no_aplica,13.77,False
+PRO00042,Demonio Explorador 42,Magic: The Gathering,singles,secreta,115.47,False
+PRO00043,Rey Hechicero 43,Yu-Gi-Oh!,singles,ultra_rara,117.64,False
+PRO00044,Baraja Magic: The Gathering 44,Magic: The Gathering,decks,no_aplica,30.25,False
+PRO00045,Sobre One Piece Card Game 45,One Piece Card Game,boosters,no_aplica,9.12,False
+PRO00046,Baraja Pokemon 46,Pokemon,decks,no_aplica,38.34,True
+PRO00047,Baraja Pokemon 47,Pokemon,decks,no_aplica,17.09,True
+PRO00048,Baraja One Piece Card Game 48,One Piece Card Game,decks,no_aplica,23.9,True
+PRO00049,Baraja Pokemon 49,Pokemon,decks,no_aplica,26.68,True
+PRO00050,Sobre Pokemon 50,Pokemon,boosters,no_aplica,3.79,False
+PRO00051,Accesorio One Piece Card Game 51,One Piece Card Game,accessories,no_aplica,5.41,True
+PRO00052,Explorador Explorador 52,Yu-Gi-Oh!,singles,ultra_rara,117.77,True
+PRO00053,Accesorio Yu-Gi-Oh! 53,Yu-Gi-Oh!,accessories,no_aplica,14.8,True
+PRO00054,Sobre Disney Lorcana 54,Disney Lorcana,boosters,no_aplica,8.15,True
+PRO00055,Sobre One Piece Card Game 55,One Piece Card Game,boosters,no_aplica,4.25,True
+PRO00056,Accesorio Yu-Gi-Oh! 56,Yu-Gi-Oh!,accessories,no_aplica,6.82,True
+PRO00057,Baraja One Piece Card Game 57,One Piece Card Game,decks,no_aplica,25.9,False
+PRO00058,Baraja Pokemon 58,Pokemon,decks,no_aplica,20.31,True
+PRO00059,Sobre One Piece Card Game 59,One Piece Card Game,boosters,no_aplica,7.12,True
+PRO00060,Fenix Demonio 60,Yu-Gi-Oh!,singles,ultra_rara,126.32,True
+PRO00061,Baraja One Piece Card Game 61,One Piece Card Game,decks,no_aplica,26.21,True
+PRO00062,Baraja Yu-Gi-Oh! 62,Yu-Gi-Oh!,decks,no_aplica,31.91,True
+PRO00063,Baraja One Piece Card Game 63,One Piece Card Game,decks,no_aplica,17.86,False
+PRO00064,Baraja Yu-Gi-Oh! 64,Yu-Gi-Oh!,decks,no_aplica,36.25,False
+PRO00065,Sobre Disney Lorcana 65,Disney Lorcana,boosters,no_aplica,5.93,True
+PRO00066,Baraja One Piece Card Game 66,One Piece Card Game,decks,no_aplica,15.76,True
+PRO00067,Sobre Disney Lorcana 67,Disney Lorcana,boosters,no_aplica,9.14,True
+PRO00068,Sobre One Piece Card Game 68,One Piece Card Game,boosters,no_aplica,6.95,True
+PRO00069,Accesorio Pokemon 69,Pokemon,accessories,no_aplica,24.21,True
+PRO00070,Sobre Yu-Gi-Oh! 70,Yu-Gi-Oh!,boosters,no_aplica,5.27,True
+PRO00071,Accesorio One Piece Card Game 71,One Piece Card Game,accessories,no_aplica,4.44,False
+PRO00072,Accesorio Disney Lorcana 72,Disney Lorcana,accessories,no_aplica,19.63,False
+PRO00073,Bestia Demonio 73,Disney Lorcana,singles,secreta,105.39,True
+PRO00074,Sobre Pokemon 74,Pokemon,boosters,no_aplica,8.92,True
+PRO00075,Explorador Rey 75,Magic: The Gathering,singles,ultra_rara,101.78,True
+PRO00076,Dragon Mago 76,One Piece Card Game,singles,secreta,39.18,True
+PRO00077,Baraja One Piece Card Game 77,One Piece Card Game,decks,no_aplica,24.91,True
+PRO00078,Guardian Mago 78,Yu-Gi-Oh!,singles,comun,44.67,True
+PRO00079,Baraja Magic: The Gathering 79,Magic: The Gathering,decks,no_aplica,22.29,False
+PRO00080,Accesorio Magic: The Gathering 80,Magic: The Gathering,accessories,no_aplica,13.49,True
+PRO00081,Accesorio One Piece Card Game 81,One Piece Card Game,accessories,no_aplica,12.52,True
+PRO00082,Dragon Espadachin 82,Pokemon,singles,comun,51.79,True
+PRO00083,Sobre Magic: The Gathering 83,Magic: The Gathering,boosters,no_aplica,7.97,True
+PRO00084,Accesorio Disney Lorcana 84,Disney Lorcana,accessories,no_aplica,33.63,True
+PRO00085,Sobre One Piece Card Game 85,One Piece Card Game,boosters,no_aplica,4.68,False
+PRO00086,Princesa Explorador 86,One Piece Card Game,singles,ultra_rara,132.52,False
+PRO00087,Princesa Guerrero 87,One Piece Card Game,singles,comun,31.26,True
+PRO00088,Sobre Disney Lorcana 88,Disney Lorcana,boosters,no_aplica,6.29,True
+PRO00089,Hechicero Rey 89,One Piece Card Game,singles,secreta,129.46,True
+PRO00090,Accesorio Disney Lorcana 90,Disney Lorcana,accessories,no_aplica,22.17,True
+PRO00091,Baraja Yu-Gi-Oh! 91,Yu-Gi-Oh!,decks,no_aplica,39.9,True
+PRO00092,Rey Caballero 92,Yu-Gi-Oh!,singles,poco_comun,47.32,True
+PRO00093,Sobre Pokemon 93,Pokemon,boosters,no_aplica,6.36,True
+PRO00094,Accesorio Disney Lorcana 94,Disney Lorcana,accessories,no_aplica,15.8,True
+PRO00095,Accesorio Disney Lorcana 95,Disney Lorcana,accessories,no_aplica,15.96,False
+PRO00096,Sobre Disney Lorcana 96,Disney Lorcana,boosters,no_aplica,7.99,False
+PRO00097,Sobre Yu-Gi-Oh! 97,Yu-Gi-Oh!,boosters,no_aplica,4.68,False
+PRO00098,Espadachin Demonio 98,Disney Lorcana,singles,ultra_rara,142.8,True
+PRO00099,Accesorio Magic: The Gathering 99,Magic: The Gathering,accessories,no_aplica,33.81,False
+PRO00100,Accesorio One Piece Card Game 100,One Piece Card Game,accessories,no_aplica,15.72,False
+PRO00101,Sobre One Piece Card Game 101,One Piece Card Game,boosters,no_aplica,3.74,True
+PRO00102,Baraja Magic: The Gathering 102,Magic: The Gathering,decks,no_aplica,13.08,True
+PRO00103,Baraja Disney Lorcana 103,Disney Lorcana,decks,no_aplica,17.55,False
+PRO00104,Accesorio Disney Lorcana 104,Disney Lorcana,accessories,no_aplica,20.14,True
+PRO00105,Hechicero Bestia 105,Disney Lorcana,singles,rara,81.69,True
+PRO00106,Sobre One Piece Card Game 106,One Piece Card Game,boosters,no_aplica,11.91,True
+PRO00107,Baraja Magic: The Gathering 107,Magic: The Gathering,decks,no_aplica,40.87,True
+PRO00108,Baraja One Piece Card Game 108,One Piece Card Game,decks,no_aplica,23.5,True
+PRO00109,Bestia Bestia 109,One Piece Card Game,singles,secreta,35.92,True
+PRO00110,Accesorio Disney Lorcana 110,Disney Lorcana,accessories,no_aplica,7.48,True
+PRO00111,Sobre Magic: The Gathering 111,Magic: The Gathering,boosters,no_aplica,10.25,True
+PRO00112,Baraja Disney Lorcana 112,Disney Lorcana,decks,no_aplica,31.7,True
+PRO00113,Baraja Yu-Gi-Oh! 113,Yu-Gi-Oh!,decks,no_aplica,21.55,True
+PRO00114,Caballero Bestia 114,Disney Lorcana,singles,comun,117.96,True
+PRO00115,Sobre Magic: The Gathering 115,Magic: The Gathering,boosters,no_aplica,5.25,True
+PRO00116,Accesorio Magic: The Gathering 116,Magic: The Gathering,accessories,no_aplica,18.15,True
+PRO00117,Accesorio One Piece Card Game 117,One Piece Card Game,accessories,no_aplica,16.92,True
+PRO00118,Baraja One Piece Card Game 118,One Piece Card Game,decks,no_aplica,34.93,True
+PRO00119,Accesorio One Piece Card Game 119,One Piece Card Game,accessories,no_aplica,12.8,True
+PRO00120,Accesorio Pokemon 120,Pokemon,accessories,no_aplica,22.95,True
+PRO00121,Accesorio Pokemon 121,Pokemon,accessories,no_aplica,9.19,False
+PRO00122,Accesorio Magic: The Gathering 122,Magic: The Gathering,accessories,no_aplica,10.86,True
+PRO00123,Sobre Yu-Gi-Oh! 123,Yu-Gi-Oh!,boosters,no_aplica,8.1,False
+PRO00124,Dragon Mago 124,Yu-Gi-Oh!,singles,ultra_rara,94.11,True
+PRO00125,Sobre Pokemon 125,Pokemon,boosters,no_aplica,6.97,True
+PRO00126,Sobre One Piece Card Game 126,One Piece Card Game,boosters,no_aplica,11.96,True
+PRO00127,Sobre Yu-Gi-Oh! 127,Yu-Gi-Oh!,boosters,no_aplica,10.87,True
+PRO00128,Baraja Pokemon 128,Pokemon,decks,no_aplica,20.26,True
+PRO00129,Fenix Rey 129,Magic: The Gathering,singles,poco_comun,46.17,False
+PRO00130,Dragon Guerrero 130,Pokemon,singles,poco_comun,71.78,True
+PRO00131,Accesorio Disney Lorcana 131,Disney Lorcana,accessories,no_aplica,2.31,True
+PRO00132,Accesorio Pokemon 132,Pokemon,accessories,no_aplica,24.9,False
+PRO00133,Sobre Pokemon 133,Pokemon,boosters,no_aplica,6.45,True
+PRO00134,Baraja Pokemon 134,Pokemon,decks,no_aplica,24.13,True
+PRO00135,Accesorio Magic: The Gathering 135,Magic: The Gathering,accessories,no_aplica,27.52,True
+PRO00136,Coloso Explorador 136,Magic: The Gathering,singles,poco_comun,1.77,False
+PRO00137,Sobre Yu-Gi-Oh! 137,Yu-Gi-Oh!,boosters,no_aplica,8.65,True
+PRO00138,Accesorio One Piece Card Game 138,One Piece Card Game,accessories,no_aplica,30.38,True
+PRO00139,Sobre Pokemon 139,Pokemon,boosters,no_aplica,9.77,False
+PRO00140,Accesorio Yu-Gi-Oh! 140,Yu-Gi-Oh!,accessories,no_aplica,12.38,True
+PRO00141,Baraja Magic: The Gathering 141,Magic: The Gathering,decks,no_aplica,33.27,True
+PRO00142,Baraja Disney Lorcana 142,Disney Lorcana,decks,no_aplica,37.71,True
+PRO00143,Sobre Yu-Gi-Oh! 143,Yu-Gi-Oh!,boosters,no_aplica,7.66,True
+PRO00144,Baraja One Piece Card Game 144,One Piece Card Game,decks,no_aplica,33.32,True
+PRO00145,Accesorio One Piece Card Game 145,One Piece Card Game,accessories,no_aplica,5.72,False
+PRO00146,Coloso Invocador 146,Disney Lorcana,singles,rara,146.67,True
+PRO00147,Accesorio Magic: The Gathering 147,Magic: The Gathering,accessories,no_aplica,30.41,False
+PRO00148,Sobre Yu-Gi-Oh! 148,Yu-Gi-Oh!,boosters,no_aplica,9.86,True
+PRO00149,Dragon Hechicero 149,Pokemon,singles,comun,32.75,False
+PRO00150,Baraja Disney Lorcana 150,Disney Lorcana,decks,no_aplica,32.74,False
+PRO00151,Accesorio One Piece Card Game 151,One Piece Card Game,accessories,no_aplica,4.72,True
+PRO00152,Hechicero Mago 152,Yu-Gi-Oh!,singles,poco_comun,76.94,True
+PRO00153,Baraja Disney Lorcana 153,Disney Lorcana,decks,no_aplica,24.89,True
+PRO00154,Accesorio Yu-Gi-Oh! 154,Yu-Gi-Oh!,accessories,no_aplica,26.09,True
+PRO00155,Sobre Pokemon 155,Pokemon,boosters,no_aplica,3.78,False
+PRO00156,Accesorio Pokemon 156,Pokemon,accessories,no_aplica,22.21,True
+PRO00157,Sobre Yu-Gi-Oh! 157,Yu-Gi-Oh!,boosters,no_aplica,4.07,True
+PRO00158,Sobre Pokemon 158,Pokemon,boosters,no_aplica,7.47,True
+PRO00159,Baraja Disney Lorcana 159,Disney Lorcana,decks,no_aplica,17.51,True
+PRO00160,Bestia Invocador 160,Yu-Gi-Oh!,singles,ultra_rara,4.89,True
+PRO00161,Hechicero Princesa 161,Disney Lorcana,singles,comun,146.27,False
+PRO00162,Baraja One Piece Card Game 162,One Piece Card Game,decks,no_aplica,13.83,True
+PRO00163,Sobre Yu-Gi-Oh! 163,Yu-Gi-Oh!,boosters,no_aplica,5.3,True
+PRO00164,Guerrero Princesa 164,Disney Lorcana,singles,comun,76.57,True
+PRO00165,Guardian Demonio 165,Magic: The Gathering,singles,poco_comun,57.76,True
+PRO00166,Accesorio Pokemon 166,Pokemon,accessories,no_aplica,9.41,True
+PRO00167,Baraja One Piece Card Game 167,One Piece Card Game,decks,no_aplica,20.95,True
+PRO00168,Baraja Disney Lorcana 168,Disney Lorcana,decks,no_aplica,15.94,True
+PRO00169,Sobre Magic: The Gathering 169,Magic: The Gathering,boosters,no_aplica,10.24,True
+PRO00170,Invocador Guardian 170,One Piece Card Game,singles,rara,129.97,True
+PRO00171,Accesorio Pokemon 171,Pokemon,accessories,no_aplica,2.26,True
+PRO00172,Baraja Yu-Gi-Oh! 172,Yu-Gi-Oh!,decks,no_aplica,36.41,True
+PRO00173,Baraja One Piece Card Game 173,One Piece Card Game,decks,no_aplica,31.53,False
+PRO00174,Sobre Magic: The Gathering 174,Magic: The Gathering,boosters,no_aplica,4.36,False
+PRO00175,Sobre Pokemon 175,Pokemon,boosters,no_aplica,7.87,True
+PRO00176,Bestia Rey 176,Yu-Gi-Oh!,singles,rara,56.75,True
+PRO00177,Sobre Magic: The Gathering 177,Magic: The Gathering,boosters,no_aplica,6.78,True
+PRO00178,Baraja Magic: The Gathering 178,Magic: The Gathering,decks,no_aplica,15.07,True
+PRO00179,Accesorio Disney Lorcana 179,Disney Lorcana,accessories,no_aplica,25.13,True
+PRO00180,Explorador Mago 180,One Piece Card Game,singles,ultra_rara,76.06,True
+PRO00181,Fenix Rey 181,Disney Lorcana,singles,poco_comun,144.65,True
+PRO00182,Baraja Yu-Gi-Oh! 182,Yu-Gi-Oh!,decks,no_aplica,42.56,False
+PRO00183,Baraja Yu-Gi-Oh! 183,Yu-Gi-Oh!,decks,no_aplica,26.94,True
+PRO00184,Sobre Pokemon 184,Pokemon,boosters,no_aplica,4.23,True
+PRO00185,Caballero Guardian 185,Magic: The Gathering,singles,ultra_rara,70.18,True
+PRO00186,Baraja Disney Lorcana 186,Disney Lorcana,decks,no_aplica,43.83,True
+PRO00187,Baraja One Piece Card Game 187,One Piece Card Game,decks,no_aplica,27.29,True
+PRO00188,Sobre Pokemon 188,Pokemon,boosters,no_aplica,10.27,True
+PRO00189,Guerrero Espadachin 189,Disney Lorcana,singles,poco_comun,128.56,True
+PRO00190,Baraja Magic: The Gathering 190,Magic: The Gathering,decks,no_aplica,25.08,True
+PRO00191,Baraja Yu-Gi-Oh! 191,Yu-Gi-Oh!,decks,no_aplica,39.06,True
+PRO00192,Accesorio Pokemon 192,Pokemon,accessories,no_aplica,30.2,True
+PRO00193,Accesorio Pokemon 193,Pokemon,accessories,no_aplica,5.36,True
+PRO00194,Dragon Espadachin 194,Pokemon,singles,poco_comun,117.25,True
+PRO00195,Accesorio Magic: The Gathering 195,Magic: The Gathering,accessories,no_aplica,14.28,True
+PRO00196,Baraja Disney Lorcana 196,Disney Lorcana,decks,no_aplica,42.28,True
+PRO00197,Guerrero Invocador 197,Pokemon,singles,poco_comun,97.08,True
+PRO00198,Dragon Guardian 198,Yu-Gi-Oh!,singles,secreta,8.07,False
+PRO00199,Accesorio One Piece Card Game 199,One Piece Card Game,accessories,no_aplica,2.97,False
+PRO00200,Baraja Magic: The Gathering 200,Magic: The Gathering,decks,no_aplica,19.09,True
+PRO00201,Baraja Yu-Gi-Oh! 201,Yu-Gi-Oh!,decks,no_aplica,26.72,True
+PRO00202,Sobre Pokemon 202,Pokemon,boosters,no_aplica,8.83,False
+PRO00203,Accesorio One Piece Card Game 203,One Piece Card Game,accessories,no_aplica,4.01,True
+PRO00204,Sobre One Piece Card Game 204,One Piece Card Game,boosters,no_aplica,6.77,True
+PRO00205,Fenix Bestia 205,Disney Lorcana,singles,ultra_rara,107.15,False
+PRO00206,Baraja Yu-Gi-Oh! 206,Yu-Gi-Oh!,decks,no_aplica,24.82,True
+PRO00207,Baraja Pokemon 207,Pokemon,decks,no_aplica,31.7,True
+PRO00208,Bestia Guardian 208,Yu-Gi-Oh!,singles,secreta,79.65,True
+PRO00209,Guerrero Rey 209,Magic: The Gathering,singles,secreta,36.55,True
+PRO00210,Accesorio Magic: The Gathering 210,Magic: The Gathering,accessories,no_aplica,13.71,True
+PRO00211,Sobre Magic: The Gathering 211,Magic: The Gathering,boosters,no_aplica,8.33,True
+PRO00212,Princesa Princesa 212,Disney Lorcana,singles,secreta,53.08,True
+PRO00213,Sobre Disney Lorcana 213,Disney Lorcana,boosters,no_aplica,10.53,False
+PRO00214,Baraja Disney Lorcana 214,Disney Lorcana,decks,no_aplica,17.79,True
+PRO00215,Guerrero Explorador 215,Pokemon,singles,secreta,33.21,False
+PRO00216,Baraja Pokemon 216,Pokemon,decks,no_aplica,42.29,True
+PRO00217,Baraja Magic: The Gathering 217,Magic: The Gathering,decks,no_aplica,35.66,True
+PRO00218,Caballero Explorador 218,Pokemon,singles,poco_comun,105.85,True
+PRO00219,Baraja Disney Lorcana 219,Disney Lorcana,decks,no_aplica,43.7,True
+PRO00220,Demonio Hechicero 220,One Piece Card Game,singles,poco_comun,48.73,False
+PRO00221,Baraja One Piece Card Game 221,One Piece Card Game,decks,no_aplica,17.75,True
+PRO00222,Sobre Magic: The Gathering 222,Magic: The Gathering,boosters,no_aplica,6.41,True
+PRO00223,Sobre Magic: The Gathering 223,Magic: The Gathering,boosters,no_aplica,9.56,False
+PRO00224,Caballero Explorador 224,Disney Lorcana,singles,secreta,48.07,True
+PRO00225,Invocador Guardian 225,Disney Lorcana,singles,comun,21.53,True
+PRO00226,Baraja Yu-Gi-Oh! 226,Yu-Gi-Oh!,decks,no_aplica,17.54,True
+PRO00227,Accesorio Yu-Gi-Oh! 227,Yu-Gi-Oh!,accessories,no_aplica,2.38,True
+PRO00228,Demonio Hechicero 228,Magic: The Gathering,singles,comun,118.16,True
+PRO00229,Accesorio One Piece Card Game 229,One Piece Card Game,accessories,no_aplica,26.18,True
+PRO00230,Accesorio One Piece Card Game 230,One Piece Card Game,accessories,no_aplica,31.1,True
+PRO00231,Accesorio Disney Lorcana 231,Disney Lorcana,accessories,no_aplica,5.35,False
+PRO00232,Sobre Disney Lorcana 232,Disney Lorcana,boosters,no_aplica,4.46,True
+PRO00233,Baraja Pokemon 233,Pokemon,decks,no_aplica,12.66,True
+PRO00234,Demonio Caballero 234,Pokemon,singles,poco_comun,133.25,True
+PRO00235,Demonio Explorador 235,Disney Lorcana,singles,ultra_rara,147.8,True
+PRO00236,Sobre One Piece Card Game 236,One Piece Card Game,boosters,no_aplica,8.47,False
+PRO00237,Mago Demonio 237,Magic: The Gathering,singles,poco_comun,31.23,False
+PRO00238,Baraja Disney Lorcana 238,Disney Lorcana,decks,no_aplica,33.8,True
+PRO00239,Dragon Fenix 239,Magic: The Gathering,singles,ultra_rara,85.98,True
+PRO00240,Baraja Pokemon 240,Pokemon,decks,no_aplica,12.13,True
+PRO00241,Accesorio Yu-Gi-Oh! 241,Yu-Gi-Oh!,accessories,no_aplica,8.59,True
+PRO00242,Sobre Magic: The Gathering 242,Magic: The Gathering,boosters,no_aplica,8.74,True
+PRO00243,Hechicero Bestia 243,One Piece Card Game,singles,ultra_rara,59.92,True
+PRO00244,Accesorio Pokemon 244,Pokemon,accessories,no_aplica,8.1,False
+PRO00245,Sobre Yu-Gi-Oh! 245,Yu-Gi-Oh!,boosters,no_aplica,7.01,True
+PRO00246,Accesorio One Piece Card Game 246,One Piece Card Game,accessories,no_aplica,10.69,True
+PRO00247,Caballero Bestia 247,Disney Lorcana,singles,comun,104.62,True
+PRO00248,Accesorio Yu-Gi-Oh! 248,Yu-Gi-Oh!,accessories,no_aplica,34.03,True
+PRO00249,Espadachin Fenix 249,Disney Lorcana,singles,ultra_rara,122.85,False
+PRO00250,Sobre Disney Lorcana 250,Disney Lorcana,boosters,no_aplica,7.29,True
+PRO00251,Coloso Explorador 251,One Piece Card Game,singles,secreta,135.12,True
+PRO00252,Accesorio Pokemon 252,Pokemon,accessories,no_aplica,7.71,True
+PRO00253,Sobre Magic: The Gathering 253,Magic: The Gathering,boosters,no_aplica,4.14,False
+PRO00254,Accesorio Pokemon 254,Pokemon,accessories,no_aplica,8.66,True
+PRO00255,Baraja Disney Lorcana 255,Disney Lorcana,decks,no_aplica,22.55,True
+PRO00256,Accesorio Pokemon 256,Pokemon,accessories,no_aplica,20.36,True
+PRO00257,Accesorio Yu-Gi-Oh! 257,Yu-Gi-Oh!,accessories,no_aplica,32.27,True
+PRO00258,Accesorio Disney Lorcana 258,Disney Lorcana,accessories,no_aplica,5.71,True
+PRO00259,Invocador Mago 259,Magic: The Gathering,singles,comun,84.62,True
+PRO00260,Baraja Disney Lorcana 260,Disney Lorcana,decks,no_aplica,40.97,True
+PRO00261,Accesorio One Piece Card Game 261,One Piece Card Game,accessories,no_aplica,20.88,False
+PRO00262,Sobre Pokemon 262,Pokemon,boosters,no_aplica,5.48,True
+PRO00263,Accesorio Disney Lorcana 263,Disney Lorcana,accessories,no_aplica,3.28,True
+PRO00264,Princesa Guardian 264,Magic: The Gathering,singles,rara,138.16,True
+PRO00265,Baraja Yu-Gi-Oh! 265,Yu-Gi-Oh!,decks,no_aplica,22.26,False
+PRO00266,Sobre Pokemon 266,Pokemon,boosters,no_aplica,4.21,False
+PRO00267,Baraja Yu-Gi-Oh! 267,Yu-Gi-Oh!,decks,no_aplica,36.05,True
+PRO00268,Accesorio Magic: The Gathering 268,Magic: The Gathering,accessories,no_aplica,8.98,False
+PRO00269,Baraja One Piece Card Game 269,One Piece Card Game,decks,no_aplica,39.09,True
+PRO00270,Baraja Pokemon 270,Pokemon,decks,no_aplica,35.42,False
+PRO00271,Caballero Guerrero 271,Magic: The Gathering,singles,poco_comun,131.34,True
+PRO00272,Guardian Dragon 272,Magic: The Gathering,singles,poco_comun,137.75,True
+PRO00273,Accesorio Yu-Gi-Oh! 273,Yu-Gi-Oh!,accessories,no_aplica,18.67,True
+PRO00274,Sobre Pokemon 274,Pokemon,boosters,no_aplica,6.35,False
+PRO00275,Accesorio Magic: The Gathering 275,Magic: The Gathering,accessories,no_aplica,21.37,True
+PRO00276,Sobre Yu-Gi-Oh! 276,Yu-Gi-Oh!,boosters,no_aplica,10.54,True
+PRO00277,Baraja Pokemon 277,Pokemon,decks,no_aplica,12.91,True
+PRO00278,Sobre Magic: The Gathering 278,Magic: The Gathering,boosters,no_aplica,10.71,True
+PRO00279,Baraja Magic: The Gathering 279,Magic: The Gathering,decks,no_aplica,33.5,True
+PRO00280,Accesorio Pokemon 280,Pokemon,accessories,no_aplica,32.08,True
+PRO00281,Guerrero Hechicero 281,Disney Lorcana,singles,rara,91.45,True
+PRO00282,Accesorio One Piece Card Game 282,One Piece Card Game,accessories,no_aplica,30.1,False
+PRO00283,Sobre Yu-Gi-Oh! 283,Yu-Gi-Oh!,boosters,no_aplica,7.2,False
+PRO00284,Dragon Coloso 284,Disney Lorcana,singles,rara,149.91,True
+PRO00285,Guardian Mago 285,Yu-Gi-Oh!,singles,rara,50.77,True
+PRO00286,Baraja Yu-Gi-Oh! 286,Yu-Gi-Oh!,decks,no_aplica,33.65,True
+PRO00287,Sobre Magic: The Gathering 287,Magic: The Gathering,boosters,no_aplica,7.66,True
+PRO00288,Accesorio Pokemon 288,Pokemon,accessories,no_aplica,23.8,True
+PRO00289,Accesorio Pokemon 289,Pokemon,accessories,no_aplica,34.92,True
+PRO00290,Accesorio One Piece Card Game 290,One Piece Card Game,accessories,no_aplica,14.81,True
+PRO00291,Sobre Disney Lorcana 291,Disney Lorcana,boosters,no_aplica,6.09,True
+PRO00292,Accesorio Disney Lorcana 292,Disney Lorcana,accessories,no_aplica,31.92,True
+PRO00293,Baraja Disney Lorcana 293,Disney Lorcana,decks,no_aplica,39.9,True
+PRO00294,Guardian Caballero 294,Yu-Gi-Oh!,singles,secreta,111.27,True
+PRO00295,Guerrero Demonio 295,Yu-Gi-Oh!,singles,rara,33.89,False
+PRO00296,Baraja Yu-Gi-Oh! 296,Yu-Gi-Oh!,decks,no_aplica,20.6,True
+PRO00297,Guardian Dragon 297,One Piece Card Game,singles,secreta,130.03,True
+PRO00298,Sobre One Piece Card Game 298,One Piece Card Game,boosters,no_aplica,7.5,False
+PRO00299,Baraja Disney Lorcana 299,Disney Lorcana,decks,no_aplica,25.63,True
+PRO00300,Sobre Magic: The Gathering 300,Magic: The Gathering,boosters,no_aplica,6.08,False
+PRO00301,Baraja Magic: The Gathering 301,Magic: The Gathering,decks,no_aplica,40.46,True
+PRO00302,Accesorio Pokemon 302,Pokemon,accessories,no_aplica,12.98,True
+PRO00303,Dragon Guardian 303,Yu-Gi-Oh!,singles,poco_comun,41.39,True
+PRO00304,Caballero Explorador 304,One Piece Card Game,singles,ultra_rara,65.34,False
+PRO00305,Accesorio One Piece Card Game 305,One Piece Card Game,accessories,no_aplica,14.65,True
+PRO00306,Sobre Disney Lorcana 306,Disney Lorcana,boosters,no_aplica,9.58,True
+PRO00307,Sobre Yu-Gi-Oh! 307,Yu-Gi-Oh!,boosters,no_aplica,3.16,True
+PRO00308,Sobre Magic: The Gathering 308,Magic: The Gathering,boosters,no_aplica,9.24,True
+PRO00309,Sobre Yu-Gi-Oh! 309,Yu-Gi-Oh!,boosters,no_aplica,3.92,True
+PRO00310,Espadachin Dragon 310,Magic: The Gathering,singles,rara,45.08,False
+PRO00311,Baraja Disney Lorcana 311,Disney Lorcana,decks,no_aplica,26.31,True
+PRO00312,Accesorio Yu-Gi-Oh! 312,Yu-Gi-Oh!,accessories,no_aplica,13.86,True
+PRO00313,Accesorio Magic: The Gathering 313,Magic: The Gathering,accessories,no_aplica,2.63,True
+PRO00314,Sobre Magic: The Gathering 314,Magic: The Gathering,boosters,no_aplica,9.61,True
+PRO00315,Baraja Pokemon 315,Pokemon,decks,no_aplica,35.47,True
+PRO00316,Baraja One Piece Card Game 316,One Piece Card Game,decks,no_aplica,37.45,True
+PRO00317,Rey Mago 317,Disney Lorcana,singles,comun,98.21,True
+PRO00318,Accesorio Pokemon 318,Pokemon,accessories,no_aplica,16.66,True
+PRO00319,Baraja Disney Lorcana 319,Disney Lorcana,decks,no_aplica,27.66,True
+PRO00320,Hechicero Fenix 320,Magic: The Gathering,singles,secreta,99.42,True
+PRO00321,Sobre Disney Lorcana 321,Disney Lorcana,boosters,no_aplica,6.77,True
+PRO00322,Hechicero Mago 322,Disney Lorcana,singles,ultra_rara,117.82,True
+PRO00323,Sobre Disney Lorcana 323,Disney Lorcana,boosters,no_aplica,10.0,True
+PRO00324,Accesorio Yu-Gi-Oh! 324,Yu-Gi-Oh!,accessories,no_aplica,11.75,True
+PRO00325,Accesorio Disney Lorcana 325,Disney Lorcana,accessories,no_aplica,32.04,False
+PRO00326,Sobre Yu-Gi-Oh! 326,Yu-Gi-Oh!,boosters,no_aplica,3.02,True
+PRO00327,Accesorio Pokemon 327,Pokemon,accessories,no_aplica,6.92,True
+PRO00328,Princesa Princesa 328,Disney Lorcana,singles,rara,15.64,True
+PRO00329,Baraja One Piece Card Game 329,One Piece Card Game,decks,no_aplica,20.72,True
+PRO00330,Sobre Pokemon 330,Pokemon,boosters,no_aplica,10.87,True
+PRO00331,Baraja Yu-Gi-Oh! 331,Yu-Gi-Oh!,decks,no_aplica,26.06,True
+PRO00332,Dragon Espadachin 332,Pokemon,singles,poco_comun,21.19,True
+PRO00333,Accesorio Yu-Gi-Oh! 333,Yu-Gi-Oh!,accessories,no_aplica,33.52,True
+PRO00334,Baraja Pokemon 334,Pokemon,decks,no_aplica,38.89,True
+PRO00335,Accesorio Pokemon 335,Pokemon,accessories,no_aplica,15.21,False
+PRO00336,Accesorio Yu-Gi-Oh! 336,Yu-Gi-Oh!,accessories,no_aplica,24.77,False
+PRO00337,Sobre One Piece Card Game 337,One Piece Card Game,boosters,no_aplica,4.02,True
+PRO00338,Fenix Invocador 338,Magic: The Gathering,singles,secreta,88.82,False
+PRO00339,Accesorio Magic: The Gathering 339,Magic: The Gathering,accessories,no_aplica,27.71,True
+PRO00340,Accesorio Magic: The Gathering 340,Magic: The Gathering,accessories,no_aplica,32.37,True
+PRO00341,Accesorio One Piece Card Game 341,One Piece Card Game,accessories,no_aplica,3.52,True
+PRO00342,Princesa Espadachin 342,Yu-Gi-Oh!,singles,secreta,101.85,True
+PRO00343,Fenix Rey 343,Yu-Gi-Oh!,singles,ultra_rara,109.13,True
+PRO00344,Sobre One Piece Card Game 344,One Piece Card Game,boosters,no_aplica,10.55,True
+PRO00345,Sobre Pokemon 345,Pokemon,boosters,no_aplica,7.55,False
+PRO00346,Sobre One Piece Card Game 346,One Piece Card Game,boosters,no_aplica,3.67,False
+PRO00347,Sobre Yu-Gi-Oh! 347,Yu-Gi-Oh!,boosters,no_aplica,5.98,True
+PRO00348,Sobre Pokemon 348,Pokemon,boosters,no_aplica,7.95,False
+PRO00349,Sobre One Piece Card Game 349,One Piece Card Game,boosters,no_aplica,3.71,False
+PRO00350,Accesorio Disney Lorcana 350,Disney Lorcana,accessories,no_aplica,4.9,False
+PRO00351,Baraja One Piece Card Game 351,One Piece Card Game,decks,no_aplica,15.92,False
+PRO00352,Fenix Fenix 352,Pokemon,singles,secreta,5.86,True
+PRO00353,Baraja Pokemon 353,Pokemon,decks,no_aplica,41.37,True
+PRO00354,Baraja One Piece Card Game 354,One Piece Card Game,decks,no_aplica,23.99,True
+PRO00355,Accesorio Magic: The Gathering 355,Magic: The Gathering,accessories,no_aplica,12.96,False
+PRO00356,Accesorio Yu-Gi-Oh! 356,Yu-Gi-Oh!,accessories,no_aplica,5.76,True
+PRO00357,Baraja Pokemon 357,Pokemon,decks,no_aplica,23.72,True
+PRO00358,Baraja Disney Lorcana 358,Disney Lorcana,decks,no_aplica,35.17,True
+PRO00359,Accesorio Magic: The Gathering 359,Magic: The Gathering,accessories,no_aplica,6.63,False
+PRO00360,Baraja Pokemon 360,Pokemon,decks,no_aplica,32.16,True
+PRO00361,Accesorio Pokemon 361,Pokemon,accessories,no_aplica,9.11,True
+PRO00362,Bestia Fenix 362,Yu-Gi-Oh!,singles,secreta,7.45,True
+PRO00363,Accesorio One Piece Card Game 363,One Piece Card Game,accessories,no_aplica,23.73,True
+PRO00364,Coloso Princesa 364,One Piece Card Game,singles,ultra_rara,7.76,False
+PRO00365,Sobre Disney Lorcana 365,Disney Lorcana,boosters,no_aplica,9.23,True
+PRO00366,Fenix Rey 366,Magic: The Gathering,singles,rara,90.28,False
+PRO00367,Sobre One Piece Card Game 367,One Piece Card Game,boosters,no_aplica,5.46,True
+PRO00368,Accesorio Yu-Gi-Oh! 368,Yu-Gi-Oh!,accessories,no_aplica,28.56,True
+PRO00369,Baraja One Piece Card Game 369,One Piece Card Game,decks,no_aplica,39.82,True
+PRO00370,Sobre Disney Lorcana 370,Disney Lorcana,boosters,no_aplica,4.81,True
+PRO00371,Sobre Yu-Gi-Oh! 371,Yu-Gi-Oh!,boosters,no_aplica,11.83,True
+PRO00372,Baraja Disney Lorcana 372,Disney Lorcana,decks,no_aplica,35.44,True
+PRO00373,Accesorio Disney Lorcana 373,Disney Lorcana,accessories,no_aplica,21.23,False
+PRO00374,Baraja Disney Lorcana 374,Disney Lorcana,decks,no_aplica,40.96,False
+PRO00375,Dragon Fenix 375,Pokemon,singles,comun,22.23,True
+PRO00376,Sobre Yu-Gi-Oh! 376,Yu-Gi-Oh!,boosters,no_aplica,11.85,True
+PRO00377,Princesa Bestia 377,Magic: The Gathering,singles,secreta,44.62,True
+PRO00378,Accesorio Yu-Gi-Oh! 378,Yu-Gi-Oh!,accessories,no_aplica,5.38,True
+PRO00379,Accesorio Disney Lorcana 379,Disney Lorcana,accessories,no_aplica,9.84,True
+PRO00380,Accesorio Pokemon 380,Pokemon,accessories,no_aplica,14.79,True
+PRO00381,Dragon Princesa 381,Disney Lorcana,singles,secreta,38.08,False
+PRO00382,Baraja Magic: The Gathering 382,Magic: The Gathering,decks,no_aplica,36.92,True
+PRO00383,Baraja Magic: The Gathering 383,Magic: The Gathering,decks,no_aplica,26.81,True
+PRO00384,Sobre Magic: The Gathering 384,Magic: The Gathering,boosters,no_aplica,9.62,True
+PRO00385,Fenix Hechicero 385,One Piece Card Game,singles,poco_comun,83.71,True
+PRO00386,Baraja Disney Lorcana 386,Disney Lorcana,decks,no_aplica,12.19,False
+PRO00387,Caballero Invocador 387,Magic: The Gathering,singles,comun,48.73,True
+PRO00388,Baraja One Piece Card Game 388,One Piece Card Game,decks,no_aplica,14.41,True
+PRO00389,Sobre Disney Lorcana 389,Disney Lorcana,boosters,no_aplica,11.61,True
+PRO00390,Sobre Disney Lorcana 390,Disney Lorcana,boosters,no_aplica,6.74,False
+PRO00391,Baraja Pokemon 391,Pokemon,decks,no_aplica,19.3,True
+PRO00392,Baraja Yu-Gi-Oh! 392,Yu-Gi-Oh!,decks,no_aplica,23.91,True
+PRO00393,Accesorio Disney Lorcana 393,Disney Lorcana,accessories,no_aplica,34.89,True
+PRO00394,Baraja Pokemon 394,Pokemon,decks,no_aplica,26.71,True
+PRO00395,Baraja Pokemon 395,Pokemon,decks,no_aplica,24.59,True
+PRO00396,Baraja One Piece Card Game 396,One Piece Card Game,decks,no_aplica,29.83,True
+PRO00397,Baraja Pokemon 397,Pokemon,decks,no_aplica,28.97,False
+PRO00398,Hechicero Invocador 398,One Piece Card Game,singles,rara,97.9,True
+PRO00399,Sobre Pokemon 399,Pokemon,boosters,no_aplica,11.74,True
+PRO00400,Sobre Pokemon 400,Pokemon,boosters,no_aplica,9.03,True
+PRO00401,Guerrero Coloso 401,One Piece Card Game,singles,ultra_rara,124.4,True
+PRO00402,Guardian Princesa 402,Magic: The Gathering,singles,comun,50.09,True
+PRO00403,Sobre Pokemon 403,Pokemon,boosters,no_aplica,10.15,True
+PRO00404,Sobre Disney Lorcana 404,Disney Lorcana,boosters,no_aplica,11.2,False
+PRO00405,Accesorio One Piece Card Game 405,One Piece Card Game,accessories,no_aplica,22.8,False
+PRO00406,Fenix Rey 406,Yu-Gi-Oh!,singles,comun,18.19,True
+PRO00407,Princesa Espadachin 407,Disney Lorcana,singles,secreta,11.35,True
+PRO00408,Baraja Yu-Gi-Oh! 408,Yu-Gi-Oh!,decks,no_aplica,32.02,True
+PRO00409,Accesorio One Piece Card Game 409,One Piece Card Game,accessories,no_aplica,15.04,True
+PRO00410,Sobre One Piece Card Game 410,One Piece Card Game,boosters,no_aplica,7.8,True
+PRO00411,Baraja One Piece Card Game 411,One Piece Card Game,decks,no_aplica,43.68,True
+PRO00412,Baraja Yu-Gi-Oh! 412,Yu-Gi-Oh!,decks,no_aplica,43.59,True
+PRO00413,Sobre Disney Lorcana 413,Disney Lorcana,boosters,no_aplica,4.11,True
+PRO00414,Accesorio Disney Lorcana 414,Disney Lorcana,accessories,no_aplica,19.73,True
+PRO00415,Sobre Yu-Gi-Oh! 415,Yu-Gi-Oh!,boosters,no_aplica,9.73,True
+PRO00416,Accesorio Magic: The Gathering 416,Magic: The Gathering,accessories,no_aplica,31.89,True
+PRO00417,Sobre Magic: The Gathering 417,Magic: The Gathering,boosters,no_aplica,4.99,True
+PRO00418,Caballero Rey 418,Magic: The Gathering,singles,comun,120.05,False
+PRO00419,Hechicero Rey 419,Disney Lorcana,singles,comun,10.57,True
+PRO00420,Accesorio Disney Lorcana 420,Disney Lorcana,accessories,no_aplica,33.4,True
+PRO00421,Sobre Magic: The Gathering 421,Magic: The Gathering,boosters,no_aplica,3.9,True
+PRO00422,Baraja Magic: The Gathering 422,Magic: The Gathering,decks,no_aplica,28.03,True
+PRO00423,Baraja Disney Lorcana 423,Disney Lorcana,decks,no_aplica,34.88,True
+PRO00424,Baraja Disney Lorcana 424,Disney Lorcana,decks,no_aplica,38.65,False
+PRO00425,Demonio Guerrero 425,Magic: The Gathering,singles,ultra_rara,117.96,True
+PRO00426,Sobre Yu-Gi-Oh! 426,Yu-Gi-Oh!,boosters,no_aplica,9.12,True
+PRO00427,Accesorio One Piece Card Game 427,One Piece Card Game,accessories,no_aplica,16.7,True
+PRO00428,Caballero Rey 428,One Piece Card Game,singles,rara,91.19,True
+PRO00429,Sobre Disney Lorcana 429,Disney Lorcana,boosters,no_aplica,5.37,True
+PRO00430,Espadachin Coloso 430,Pokemon,singles,secreta,94.93,False
+PRO00431,Sobre Disney Lorcana 431,Disney Lorcana,boosters,no_aplica,11.16,True
+PRO00432,Accesorio Disney Lorcana 432,Disney Lorcana,accessories,no_aplica,23.58,True
+PRO00433,Accesorio Yu-Gi-Oh! 433,Yu-Gi-Oh!,accessories,no_aplica,9.37,True
+PRO00434,Accesorio Magic: The Gathering 434,Magic: The Gathering,accessories,no_aplica,18.54,True
+PRO00435,Baraja One Piece Card Game 435,One Piece Card Game,decks,no_aplica,28.57,True
+PRO00436,Sobre Disney Lorcana 436,Disney Lorcana,boosters,no_aplica,9.81,True
+PRO00437,Sobre One Piece Card Game 437,One Piece Card Game,boosters,no_aplica,4.61,True
+PRO00438,Baraja One Piece Card Game 438,One Piece Card Game,decks,no_aplica,13.33,False
+PRO00439,Hechicero Demonio 439,Magic: The Gathering,singles,poco_comun,35.49,True
+PRO00440,Accesorio One Piece Card Game 440,One Piece Card Game,accessories,no_aplica,32.29,True
+PRO00441,Baraja Pokemon 441,Pokemon,decks,no_aplica,15.41,True
+PRO00442,Sobre Yu-Gi-Oh! 442,Yu-Gi-Oh!,boosters,no_aplica,6.39,False
+PRO00443,Coloso Hechicero 443,Yu-Gi-Oh!,singles,poco_comun,56.76,False
+PRO00444,Baraja Yu-Gi-Oh! 444,Yu-Gi-Oh!,decks,no_aplica,28.07,False
+PRO00445,Coloso Invocador 445,Disney Lorcana,singles,poco_comun,21.28,True
+PRO00446,Baraja Pokemon 446,Pokemon,decks,no_aplica,18.98,True
+PRO00447,Baraja Magic: The Gathering 447,Magic: The Gathering,decks,no_aplica,31.87,True
+PRO00448,Accesorio Magic: The Gathering 448,Magic: The Gathering,accessories,no_aplica,28.77,True
+PRO00449,Accesorio One Piece Card Game 449,One Piece Card Game,accessories,no_aplica,17.81,True
+PRO00450,Guerrero Dragon 450,One Piece Card Game,singles,secreta,19.62,True
+PRO00451,Invocador Explorador 451,Magic: The Gathering,singles,poco_comun,22.46,True
+PRO00452,Accesorio Magic: The Gathering 452,Magic: The Gathering,accessories,no_aplica,21.78,True
+PRO00453,Guerrero Guardian 453,Yu-Gi-Oh!,singles,ultra_rara,91.18,False
+PRO00454,Sobre Magic: The Gathering 454,Magic: The Gathering,boosters,no_aplica,10.47,True
+PRO00455,Sobre Disney Lorcana 455,Disney Lorcana,boosters,no_aplica,8.61,True
+PRO00456,Baraja Magic: The Gathering 456,Magic: The Gathering,decks,no_aplica,42.44,True
+PRO00457,Accesorio Magic: The Gathering 457,Magic: The Gathering,accessories,no_aplica,14.72,True
+PRO00458,Sobre Pokemon 458,Pokemon,boosters,no_aplica,7.7,False
+PRO00459,Caballero Guardian 459,Magic: The Gathering,singles,secreta,135.29,True
+PRO00460,Mago Guardian 460,Disney Lorcana,singles,secreta,99.08,True
+PRO00461,Accesorio One Piece Card Game 461,One Piece Card Game,accessories,no_aplica,14.22,True
+PRO00462,Accesorio Disney Lorcana 462,Disney Lorcana,accessories,no_aplica,9.57,False
+PRO00463,Baraja One Piece Card Game 463,One Piece Card Game,decks,no_aplica,31.44,True
+PRO00464,Sobre One Piece Card Game 464,One Piece Card Game,boosters,no_aplica,5.29,True
+PRO00465,Baraja Pokemon 465,Pokemon,decks,no_aplica,31.74,False
+PRO00466,Sobre Yu-Gi-Oh! 466,Yu-Gi-Oh!,boosters,no_aplica,3.05,True
+PRO00467,Coloso Dragon 467,Disney Lorcana,singles,poco_comun,56.57,True
+PRO00468,Baraja One Piece Card Game 468,One Piece Card Game,decks,no_aplica,15.52,False
+PRO00469,Baraja Disney Lorcana 469,Disney Lorcana,decks,no_aplica,20.62,False
+PRO00470,Baraja Disney Lorcana 470,Disney Lorcana,decks,no_aplica,32.19,False
+PRO00471,Accesorio Magic: The Gathering 471,Magic: The Gathering,accessories,no_aplica,20.22,False
+PRO00472,Baraja Magic: The Gathering 472,Magic: The Gathering,decks,no_aplica,30.45,False
+PRO00473,Baraja Yu-Gi-Oh! 473,Yu-Gi-Oh!,decks,no_aplica,31.06,False
+PRO00474,Princesa Guerrero 474,Magic: The Gathering,singles,poco_comun,67.27,True
+PRO00475,Accesorio Magic: The Gathering 475,Magic: The Gathering,accessories,no_aplica,27.94,True
+PRO00476,Accesorio Magic: The Gathering 476,Magic: The Gathering,accessories,no_aplica,33.83,True
+PRO00477,Sobre Pokemon 477,Pokemon,boosters,no_aplica,7.25,False
+PRO00478,Hechicero Guerrero 478,Pokemon,singles,secreta,55.94,True
+PRO00479,Accesorio One Piece Card Game 479,One Piece Card Game,accessories,no_aplica,22.26,True
+PRO00480,Bestia Espadachin 480,Disney Lorcana,singles,ultra_rara,26.7,False
+PRO00481,Sobre Pokemon 481,Pokemon,boosters,no_aplica,10.66,True
+PRO00482,Bestia Explorador 482,Magic: The Gathering,singles,poco_comun,76.83,True
+PRO00483,Baraja Pokemon 483,Pokemon,decks,no_aplica,19.9,True
+PRO00484,Hechicero Bestia 484,Magic: The Gathering,singles,ultra_rara,60.22,False
+PRO00485,Sobre Disney Lorcana 485,Disney Lorcana,boosters,no_aplica,7.66,True
+PRO00486,Baraja Pokemon 486,Pokemon,decks,no_aplica,35.96,True
+PRO00487,Baraja Yu-Gi-Oh! 487,Yu-Gi-Oh!,decks,no_aplica,19.47,True
+PRO00488,Accesorio One Piece Card Game 488,One Piece Card Game,accessories,no_aplica,20.97,True
+PRO00489,Accesorio Magic: The Gathering 489,Magic: The Gathering,accessories,no_aplica,18.71,True
+PRO00490,Baraja Disney Lorcana 490,Disney Lorcana,decks,no_aplica,23.22,True
+PRO00491,Baraja Disney Lorcana 491,Disney Lorcana,decks,no_aplica,40.91,True
+PRO00492,Accesorio One Piece Card Game 492,One Piece Card Game,accessories,no_aplica,20.58,True
+PRO00493,Accesorio Yu-Gi-Oh! 493,Yu-Gi-Oh!,accessories,no_aplica,24.49,True
+PRO00494,Hechicero Mago 494,One Piece Card Game,singles,poco_comun,57.71,True
+PRO00495,Accesorio Yu-Gi-Oh! 495,Yu-Gi-Oh!,accessories,no_aplica,33.53,True
+PRO00496,Sobre Yu-Gi-Oh! 496,Yu-Gi-Oh!,boosters,no_aplica,5.59,False
+PRO00497,Coloso Invocador 497,Yu-Gi-Oh!,singles,rara,27.18,True
+PRO00498,Baraja Magic: The Gathering 498,Magic: The Gathering,decks,no_aplica,18.03,True
+PRO00499,Sobre One Piece Card Game 499,One Piece Card Game,boosters,no_aplica,5.11,True
+PRO00500,Sobre Yu-Gi-Oh! 500,Yu-Gi-Oh!,boosters,no_aplica,5.06,True
