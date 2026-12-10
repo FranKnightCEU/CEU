@@ -23,3 +23,19 @@ Thumbs.db
 **/Hadoop-yarn/data/
 **/datanode*/
 **/namenode*/
+
+
+# Archivos de datos Parquet
+*.parquet
+
+# Datos internos de Docker
+Big data aplicado/CardVault/docker/data/
+
+# Bases de datos Neo4j
+**/neo4j/transactions/
+**/neo4j/data/
+**/neo4j/logs/
+
+# Archivos temporales
+*.log
+*.tmp
